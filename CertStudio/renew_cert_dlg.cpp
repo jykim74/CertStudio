@@ -392,7 +392,7 @@ void RenewCertDlg::accept()
         RevokeRec revoke;
         revoke.setCertNum( cert_num_ );
         revoke.setIssuerNum( cert.getIssuerNum() );
-        revoke.setSerial( QString("%1").arg(cert.getNum()));
+        revoke.setSerial( QString("%1").arg(cert.getSerial()));
         revoke.setReason( nReason );
         revoke.setRevokeDate( QDateTime::currentDateTime().toSecsSinceEpoch() );
         revoke.setCRLDP( cert.getCRLDP() );
