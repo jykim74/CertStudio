@@ -242,21 +242,9 @@ public slots:
     void registerKey();
     void deleteKey();
 
-#ifdef USE_CMP
-    void issueCMP();
-    void updateCMP();
-    void revokeCMP();
-#endif
-
     void verifyAudit();
     void viewTSTInfo();
     void verifyTSMessage();
-
-#ifdef USE_SCEP
-    void issueSCEP();
-    void renewSCEP();
-    void getCRLSCEP();
-#endif
 
     void clearLog();
     void toggleLog();

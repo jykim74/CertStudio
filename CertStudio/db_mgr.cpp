@@ -819,11 +819,11 @@ int DBMgr::getCertRecByDNHash( const QString strDNHash, CertRec& cert )
     return 0;
 }
 
-int DBMgr::getCertRecBySerial( const QString strSerial, CertRec& cert )
+int DBMgr::getCertRecBySerial( int nIssuerNum, const QString strSerial, CertRec& cert )
 {
     QList<CertRec> certList;
     QString strSQL = "";
-    strSQL = QString( "SELECT * FROM TB_CERT WHERE SERIAL = '%1'").arg( strSerial );
+    strSQL = QString( "SELECT * FROM TB_CERT WHERE ISSUERNUM = %1 AND SERIAL = '%2'").arg( nIssuerNum ).arg( strSerial );
 
     _getCertList( strSQL, certList );
     if( certList.size() <= 0 ) return -1;
@@ -2732,7 +2732,7 @@ int DBMgr::addTSPRec( TSPRec& tspRec )
 
     sqlQuery.prepare( "INSERT INTO TB_TSP "
                      "( SEQ, REGTIME, SERIAL, SRCHASH, POLICY, TSTINFO, DATA ) "
-                     "VALUES( ?, ?, ?, ?, ?, ? );" );
+                     "VALUES( ?, ?, ?, ?, ?, ?, ? );" );
 
     sqlQuery.bindValue( i++, tspRec.getSeq() );
     sqlQuery.bindValue( i++, (long long)tspRec.getRegTime() );

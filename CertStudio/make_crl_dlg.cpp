@@ -170,6 +170,7 @@ void MakeCRLDlg::accept()
                     .arg( caKeyPair.getParam() );
 
             manApplet->warningBox( strMsg, this );
+            ret = JSR_INVALID_ALG;
             goto end;
         }
     }
@@ -271,7 +272,7 @@ void MakeCRLDlg::accept()
         tRevokeDate = revoke.getRevokeDate();
 
         profileReason.setSN( JS_PKI_ExtNameCRLReason );
-        profileReason.setCritical( true );
+        profileReason.setCritical( false );
         profileReason.setValue( QString("%1").arg(nReason) );
         profileReason.setSeq(-1);
 

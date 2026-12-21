@@ -256,7 +256,7 @@ void RenewCertDlg::accept()
             QDateTime limitDateTime;
             QDateTime afterDateTime;
 
-            limitDateTime.setSecsSinceEpoch(tLimitBefore );
+            limitDateTime.setSecsSinceEpoch(tLimitAfter );
             afterDateTime.setSecsSinceEpoch( notAfter );
 
             QString strErr = tr("The time(%1) cannot be later than the issuer's validity end(%2).")
@@ -315,7 +315,10 @@ void RenewCertDlg::accept()
     else if( isKMIPPrivate( strKeyAlg ) == true )
     {
         if( manApplet->settingsMgr()->KMIPUse() == 0 )
+        {
+            ret = JSR_INVALID_TYPE;
             goto end;
+        }
 
         SSL_CTX *pCTX = NULL;
         SSL *pSSL = NULL;

@@ -1179,9 +1179,9 @@ static int _setNC( BIN *pBinExt, const QString strVal )
         else if( strKind == "excludedSubtrees" )
             nKind = JS_PKI_NAME_CONSTS_KIND_EST;
 
-        if( valList.size() > 3 ) nMax = valList.at(3).toInt();
+        if( valList.size() > 3 ) nMin = valList.at(3).toInt();
 
-        if( valList.size() > 4) nMin = valList.at(4).toInt();
+        if( valList.size() > 4) nMax = valList.at(4).toInt();
 
         JS_PKI_setExtNameConsts( &sNC, nMin, nMax, nType, nKind, strData.toStdString().c_str() );
 
@@ -1828,7 +1828,7 @@ int getP11Session( void *pP11CTX, int nSlotID, const QString strPIN )
     BIN binPIN = {0,0};
 
     CK_ULONG uSlotCnt = 0;
-    CK_SLOT_ID  sSlotList[10];
+    CK_SLOT_ID  sSlotList[MAX_SLOT_COUNT];
 
     int nUserType = 0;
 
@@ -3738,7 +3738,10 @@ QString getCertStatusSName( int nStatus )
 
 QString getRevokeReasonName( int nReason )
 {
-    return kRevokeReasonList.at( nReason );
+    if( nReason >= 0 && nReason <= 10 )
+        return kRevokeReasonList.at( nReason );
+    else
+        return "Unknown";
 }
 
 QString getHexString( const BIN *pBin )

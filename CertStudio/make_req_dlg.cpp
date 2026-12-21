@@ -344,6 +344,12 @@ int MakeReqDlg::genKeyPair( KeyPairRec& keyPair )
         if( manApplet->isPasswd() )
         {
             QString strHex = manApplet->getEncPriHex( &binPri );
+            if( strHex.isEmpty() )
+            {
+                ret = JSR_PASSWORD_INCORRECT;
+                goto end;
+            }
+
             keyPair.setPrivateKey( strHex );
         }
         else
@@ -455,7 +461,7 @@ void MakeReqDlg::accept()
         strParam = mNewOptionCombo->currentText();
         strAlg = getMechanism();
         QString strKeyParam = QString( "%1:%2" )
-                                  .arg( getKeyMechType( strAlg.toStdString().c_str() ))
+                                  .arg( strAlg )
                                   .arg( strParam );
 
         manApplet->settingsMgr()->setKeyTypeParam( strKeyParam );

@@ -173,6 +173,7 @@ int OCSPServer::getCertStatus( JCertIDInfo *pIDInfo, JCertStatusInfo *pStatusInf
 
     DBMgr* dbMgr = manApplet->dbMgr();
     CertRec certRec;
+    CertRec caRec;
 //    CertRec issuerRec;
     RevokeRec revokeRec;
     AuditRec auditRec;
@@ -225,7 +226,16 @@ int OCSPServer::getCertStatus( JCertIDInfo *pIDInfo, JCertStatusInfo *pStatusInf
 
     /* Need To check Issuer DN Hash too */
 
-    ret = dbMgr->getCertRecBySerial( pIDInfo->pSerial, certRec );
+    ret = dbMgr->getCertRecByDNHash( getHexString( &binCA_DNHash ), caRec );
+    if( ret != JSR_OK )
+    {
+        log( QString("fail to get ca cert by DN_Hash(%1)").arg( getHexString( &binCA_DNHash )));
+        nStatus = JS_OCSP_CERT_STATUS_UNKNOWN;
+        ret = JSR_OK;
+        goto end;
+    }
+
+    ret = dbMgr->getCertRecBySerial( caRec.getNum(), pIDInfo->pSerial, certRec );
     if( ret != JSR_OK )
     {
         log( QString("fail to get cert by serial(%1)").arg( pIDInfo->pSerial ));

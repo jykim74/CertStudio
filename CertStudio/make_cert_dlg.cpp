@@ -556,7 +556,7 @@ void MakeCertDlg::accept()
         {
             QString strAltName = profileExt.getValue();
             QString strReplace = getReplacedValue( strAltName );
-            profileExt.setValue( strAltName );
+            profileExt.setValue( strReplace );
         }
         else if( profileExt.getSN() == JS_PKI_ExtNameEKU )
         {
