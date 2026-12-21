@@ -3010,44 +3010,44 @@
         <translation type="vanished">Crear CR&amp;L</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4881"/>
-        <location filename="../mainwindow.cpp" line="5021"/>
-        <location filename="../mainwindow.cpp" line="5073"/>
-        <location filename="../mainwindow.cpp" line="5123"/>
-        <location filename="../mainwindow.cpp" line="5215"/>
-        <location filename="../mainwindow.cpp" line="5284"/>
-        <location filename="../mainwindow.cpp" line="5354"/>
-        <location filename="../mainwindow.cpp" line="5488"/>
-        <location filename="../mainwindow.cpp" line="5574"/>
+        <location filename="../mainwindow.cpp" line="3949"/>
+        <location filename="../mainwindow.cpp" line="4089"/>
+        <location filename="../mainwindow.cpp" line="4141"/>
+        <location filename="../mainwindow.cpp" line="4191"/>
+        <location filename="../mainwindow.cpp" line="4283"/>
+        <location filename="../mainwindow.cpp" line="4352"/>
+        <location filename="../mainwindow.cpp" line="4422"/>
+        <location filename="../mainwindow.cpp" line="4556"/>
+        <location filename="../mainwindow.cpp" line="4642"/>
         <source>Num</source>
         <translation>Número</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4881"/>
-        <location filename="../mainwindow.cpp" line="4955"/>
-        <location filename="../mainwindow.cpp" line="5354"/>
-        <location filename="../mainwindow.cpp" line="5424"/>
-        <location filename="../mainwindow.cpp" line="5488"/>
-        <location filename="../mainwindow.cpp" line="5626"/>
-        <location filename="../mainwindow.cpp" line="5695"/>
+        <location filename="../mainwindow.cpp" line="3949"/>
+        <location filename="../mainwindow.cpp" line="4023"/>
+        <location filename="../mainwindow.cpp" line="4422"/>
+        <location filename="../mainwindow.cpp" line="4492"/>
+        <location filename="../mainwindow.cpp" line="4556"/>
+        <location filename="../mainwindow.cpp" line="4694"/>
+        <location filename="../mainwindow.cpp" line="4763"/>
         <source>RegTime</source>
         <translation>Hora de registro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4881"/>
-        <location filename="../mainwindow.cpp" line="5123"/>
-        <location filename="../mainwindow.cpp" line="5424"/>
+        <location filename="../mainwindow.cpp" line="3949"/>
+        <location filename="../mainwindow.cpp" line="4191"/>
+        <location filename="../mainwindow.cpp" line="4492"/>
         <source>Algorithm</source>
         <translation>Algoritmo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4881"/>
-        <location filename="../mainwindow.cpp" line="4955"/>
-        <location filename="../mainwindow.cpp" line="5021"/>
-        <location filename="../mainwindow.cpp" line="5073"/>
-        <location filename="../mainwindow.cpp" line="5354"/>
-        <location filename="../mainwindow.cpp" line="5533"/>
-        <location filename="../mainwindow.cpp" line="5574"/>
+        <location filename="../mainwindow.cpp" line="3949"/>
+        <location filename="../mainwindow.cpp" line="4023"/>
+        <location filename="../mainwindow.cpp" line="4089"/>
+        <location filename="../mainwindow.cpp" line="4141"/>
+        <location filename="../mainwindow.cpp" line="4422"/>
+        <location filename="../mainwindow.cpp" line="4601"/>
+        <location filename="../mainwindow.cpp" line="4642"/>
         <source>Name</source>
         <translation>Nombre</translation>
     </message>
@@ -3056,31 +3056,31 @@
         <translation type="vanished">Parámetros</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5354"/>
-        <location filename="../mainwindow.cpp" line="5424"/>
-        <location filename="../mainwindow.cpp" line="5488"/>
-        <location filename="../mainwindow.cpp" line="5533"/>
+        <location filename="../mainwindow.cpp" line="4422"/>
+        <location filename="../mainwindow.cpp" line="4492"/>
+        <location filename="../mainwindow.cpp" line="4556"/>
+        <location filename="../mainwindow.cpp" line="4601"/>
         <source>Status</source>
         <translation>Estado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4955"/>
-        <location filename="../mainwindow.cpp" line="5424"/>
-        <location filename="../mainwindow.cpp" line="5533"/>
-        <location filename="../mainwindow.cpp" line="5626"/>
-        <location filename="../mainwindow.cpp" line="5695"/>
+        <location filename="../mainwindow.cpp" line="4023"/>
+        <location filename="../mainwindow.cpp" line="4492"/>
+        <location filename="../mainwindow.cpp" line="4601"/>
+        <location filename="../mainwindow.cpp" line="4694"/>
+        <location filename="../mainwindow.cpp" line="4763"/>
         <source>Seq</source>
         <translation>Número</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4955"/>
-        <location filename="../mainwindow.cpp" line="5021"/>
-        <location filename="../mainwindow.cpp" line="5073"/>
+        <location filename="../mainwindow.cpp" line="4023"/>
+        <location filename="../mainwindow.cpp" line="4089"/>
+        <location filename="../mainwindow.cpp" line="4141"/>
         <source>Hash</source>
         <translation>Hash</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5488"/>
+        <location filename="../mainwindow.cpp" line="4556"/>
         <source>DN</source>
         <translation>DN</translation>
     </message>
@@ -3093,7 +3093,7 @@
         <translation type="vanished">Válido desde</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5021"/>
+        <location filename="../mainwindow.cpp" line="4089"/>
         <source>NotAfter</source>
         <translation>Válido hasta</translation>
     </message>
@@ -3102,8 +3102,8 @@
         <translation type="vanished">Plantilla de DN</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5073"/>
-        <location filename="../mainwindow.cpp" line="5215"/>
+        <location filename="../mainwindow.cpp" line="4141"/>
+        <location filename="../mainwindow.cpp" line="4283"/>
         <source>NextUpdate</source>
         <translation>Próxima actualización</translation>
     </message>
@@ -3112,7 +3112,7 @@
         <translation type="vanished">Usuario</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5215"/>
+        <location filename="../mainwindow.cpp" line="4283"/>
         <source>SignAlg</source>
         <translation>Algoritmo de firma</translation>
     </message>
@@ -3121,7 +3121,7 @@
         <translation type="vanished">Emisor</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5123"/>
+        <location filename="../mainwindow.cpp" line="4191"/>
         <source>SubjectDN</source>
         <translation>DN del sujeto</translation>
     </message>
@@ -3264,38 +3264,38 @@
         <translation type="vanished">Datos (%1) creados correctamente</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1519"/>
+        <location filename="../mainwindow.cpp" line="1525"/>
         <source>No CRL profile available</source>
         <translation>No hay perfil de CRL</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1526"/>
-        <location filename="../mainwindow.cpp" line="1559"/>
+        <location filename="../mainwindow.cpp" line="1532"/>
+        <location filename="../mainwindow.cpp" line="1565"/>
         <source>No items selected</source>
         <translation>No hay ningún elemento seleccionado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1634"/>
+        <location filename="../mainwindow.cpp" line="1640"/>
         <source>Register REG signer</source>
         <translation>Registrar firmante REG</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1648"/>
+        <location filename="../mainwindow.cpp" line="1654"/>
         <source>Register OCSP signer</source>
         <translation>Registrar firmante OCSP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1696"/>
+        <location filename="../mainwindow.cpp" line="1702"/>
         <source>Are you sure you want to delete this config?</source>
         <translation>¿Realmente desea eliminar esta configuración?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1796"/>
+        <location filename="../mainwindow.cpp" line="1802"/>
         <source>There is no CA certificate</source>
         <translation>No hay certificado de CA.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1856"/>
+        <location filename="../mainwindow.cpp" line="1862"/>
         <source>Do you want to remove it?</source>
         <translation>¿Desea quitarlo?</translation>
     </message>
@@ -3316,41 +3316,38 @@
         <translation type="vanished">No se puede leer la clave privada para KMS [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2534"/>
+        <location filename="../mainwindow.cpp" line="2540"/>
         <source>No item selected</source>
         <translation>No hay ningún elemento seleccionado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2746"/>
+        <location filename="../mainwindow.cpp" line="2752"/>
         <source>KeyNum(%1) is already used by a request or certificate</source>
         <translation>KeyNum(%1) ya está en uso por una solicitud o un certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3096"/>
+        <location filename="../mainwindow.cpp" line="3102"/>
         <source>Key activation failed</source>
         <translation>Error al activar la clave</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3099"/>
+        <location filename="../mainwindow.cpp" line="3105"/>
         <source>Key activation was successful</source>
         <translation>Clave activada correctamente</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3152"/>
+        <location filename="../mainwindow.cpp" line="3158"/>
         <source>Failed to delete key</source>
         <translation>Error al eliminar la clave</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3155"/>
+        <location filename="../mainwindow.cpp" line="3161"/>
         <source>Key deletion was successful.</source>
         <translation>Clave eliminada correctamente</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3187"/>
-        <location filename="../mainwindow.cpp" line="3348"/>
-        <location filename="../mainwindow.cpp" line="3503"/>
         <source>There are no CMP settings</source>
-        <translation>No hay configuración de CMP</translation>
+        <translation type="vanished">No hay configuración de CMP</translation>
     </message>
     <message>
         <source>There is no AuthNum</source>
@@ -3365,10 +3362,8 @@
         <translation type="vanished">No se pudo emitir el certificado mediante CMP [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3358"/>
-        <location filename="../mainwindow.cpp" line="3514"/>
         <source>There is no key pair information.</source>
-        <translation>No hay información del par de claves</translation>
+        <translation type="vanished">No hay información del par de claves</translation>
     </message>
     <message>
         <source>The certificate was updated by CMP.</source>
@@ -3387,60 +3382,50 @@
         <translation type="vanished">No se pudo revocar el certificado mediante CMP [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3572"/>
+        <location filename="../mainwindow.cpp" line="3181"/>
         <source>MAC verification successful</source>
         <translation>Verificación MAC correcta</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3574"/>
+        <location filename="../mainwindow.cpp" line="3183"/>
         <source>MAC verification failed</source>
         <translation>Error en la verificación MAC</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3674"/>
-        <location filename="../mainwindow.cpp" line="3827"/>
-        <location filename="../mainwindow.cpp" line="4062"/>
         <source>There are no SCEP settings</source>
-        <translation>No hay configuración de SCEP</translation>
+        <translation type="vanished">No hay configuración de SCEP</translation>
     </message>
     <message>
         <source>The certificate was issued by SCEP.</source>
         <translation type="vanished">El certificado se emitió mediante SCEP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4076"/>
         <source>The certificate has no key pair data</source>
-        <translation>El certificado no tiene información del par de claves</translation>
+        <translation type="vanished">El certificado no tiene información del par de claves</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3855"/>
         <source>failed to decode a certificate [%1]</source>
-        <translation>Error al decodificar el certificado [%1]</translation>
+        <translation type="vanished">Error al decodificar el certificado [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3888"/>
         <source>invalid key type [%1]</source>
-        <translation>Tipo de clave no válido [%1]</translation>
+        <translation type="vanished">Tipo de clave no válido [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3894"/>
         <source>failed to generate keypair [%1]</source>
-        <translation>Error al generar el par de claves [%1]</translation>
+        <translation type="vanished">Error al generar el par de claves [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3901"/>
         <source>failed to save keypair [%1]</source>
-        <translation>Error al guardar el par de claves [%1]</translation>
+        <translation type="vanished">Error al guardar el par de claves [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3908"/>
         <source>failed to make CSR [%1]</source>
-        <translation>Error al crear la CSR [%1]</translation>
+        <translation type="vanished">Error al crear la CSR [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3915"/>
         <source>failed to save CSR</source>
-        <translation>Error al guardar la CSR</translation>
+        <translation type="vanished">Error al guardar la CSR</translation>
     </message>
     <message>
         <source>The certificate was renewed by SCEP</source>
@@ -3451,7 +3436,7 @@
         <translation type="vanished">CRL obtenida correctamente mediante SCEP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4498"/>
+        <location filename="../mainwindow.cpp" line="3566"/>
         <source>failed to get certificate information : %1</source>
         <translation>Error al obtener la información del certificado: %1</translation>
     </message>
@@ -3460,33 +3445,33 @@
         <translation type="vanished">Error al obtener la información de revocación: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4539"/>
+        <location filename="../mainwindow.cpp" line="3607"/>
         <source>There are no OCSP settings</source>
         <translation>No hay configuración de OCSP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4590"/>
+        <location filename="../mainwindow.cpp" line="3658"/>
         <source>failed to encode request: %1</source>
         <translation>Error al codificar la solicitud: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4603"/>
+        <location filename="../mainwindow.cpp" line="3671"/>
         <source>failed to request [%1]</source>
         <translation>Error en la solicitud [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4611"/>
+        <location filename="../mainwindow.cpp" line="3679"/>
         <source>failed to decode response:%1</source>
         <translation>Error al decodificar la respuesta: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4761"/>
+        <location filename="../mainwindow.cpp" line="3829"/>
         <source>failed to login RegServer</source>
         <translation>Error al iniciar sesión en el servidor REG</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4701"/>
-        <location filename="../mainwindow.cpp" line="4767"/>
+        <location filename="../mainwindow.cpp" line="3769"/>
+        <location filename="../mainwindow.cpp" line="3835"/>
         <source>There are no REG settings</source>
         <translation>No hay configuración de REG</translation>
     </message>
@@ -3496,177 +3481,166 @@
         <translation>CertStudio se está ejecutando</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1808"/>
+        <location filename="../mainwindow.cpp" line="1814"/>
         <source>CRL verification successful</source>
         <translation>CRL verificada correctamente</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1812"/>
+        <location filename="../mainwindow.cpp" line="1818"/>
         <source>CRL verification failed: %1</source>
         <translation>Error en la verificación de la CRL: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1885"/>
+        <location filename="../mainwindow.cpp" line="1891"/>
         <source>The HSM private key is not available: %1</source>
         <translation>La clave privada del HSM no está disponible: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1893"/>
+        <location filename="../mainwindow.cpp" line="1899"/>
         <source>The KMS private key is not available: %1</source>
         <translation>La clave privada del KMS no está disponible: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2043"/>
+        <location filename="../mainwindow.cpp" line="2049"/>
         <source>Cannot read the HSM private key: %1</source>
         <translation>No se puede leer la clave privada del HSM: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2049"/>
+        <location filename="../mainwindow.cpp" line="2055"/>
         <source>Cannot read the KMS private key: %1</source>
         <translation>No se puede leer la clave privada del KMS: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2229"/>
+        <location filename="../mainwindow.cpp" line="2235"/>
         <source>cannot read KMIP private key: %1</source>
         <translation>No se puede leer la clave privada de KMIP: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2266"/>
+        <location filename="../mainwindow.cpp" line="2272"/>
         <source>Database is not open</source>
         <translation>La base de datos no está abierta</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2278"/>
+        <location filename="../mainwindow.cpp" line="2284"/>
         <source>Private keys are already encrypted.</source>
         <translation>Las claves privadas ya están cifradas.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2399"/>
+        <location filename="../mainwindow.cpp" line="2405"/>
         <source>Private keys are not encrypted.</source>
         <translation>Las claves privadas no están cifradas.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2540"/>
+        <location filename="../mainwindow.cpp" line="2546"/>
         <source>This is available only in the certificate or CRL list</source>
         <translation>Solo está disponible en la lista de certificados o de CRL</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2645"/>
+        <location filename="../mainwindow.cpp" line="2651"/>
         <source>Do you want to delete this certificate?</source>
         <translation>¿Desea eliminar este certificado?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2665"/>
+        <location filename="../mainwindow.cpp" line="2671"/>
         <source>This certificate cannot be deleted because it has issued certificates or CRLs</source>
         <translation>Este certificado no se puede eliminar porque ha emitido certificados o CRL</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3197"/>
         <source>There is no authentication number</source>
-        <translation>No hay código de autorización</translation>
+        <translation type="vanished">No hay código de autorización</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3305"/>
         <source>The certificate was issued via CMP.</source>
-        <translation>El certificado se emitió mediante CMP.</translation>
+        <translation type="vanished">El certificado se emitió mediante CMP.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3309"/>
         <source>The certificate could not be issued through CMP: %1</source>
-        <translation>Error al emitir el certificado mediante CMP: %1</translation>
+        <translation type="vanished">Error al emitir el certificado mediante CMP: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3468"/>
         <source>The certificate was updated via CMP.</source>
-        <translation>El certificado se actualizó mediante CMP.</translation>
+        <translation type="vanished">El certificado se actualizó mediante CMP.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3473"/>
         <source>The certificate could not be updated through CMP: %1</source>
-        <translation>Error al actualizar el certificado mediante CMP: %1</translation>
+        <translation type="vanished">Error al actualizar el certificado mediante CMP: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3541"/>
         <source>The certificate was revoked via CMP.</source>
-        <translation>El certificado se revocó mediante CMP.</translation>
+        <translation type="vanished">El certificado se revocó mediante CMP.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3546"/>
         <source>The certificate could not be revoked through CMP: %1</source>
-        <translation>Error al revocar el certificado mediante CMP: %1</translation>
+        <translation type="vanished">Error al revocar el certificado mediante CMP: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3768"/>
         <source>The certificate was issued via SCEP.</source>
-        <translation>El certificado se emitió mediante SCEP.</translation>
+        <translation type="vanished">El certificado se emitió mediante SCEP.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3843"/>
         <source>There is no key pair for this certificate</source>
-        <translation>No hay un par de claves para este certificado</translation>
+        <translation type="vanished">No hay un par de claves para este certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4005"/>
         <source>The certificate was renewed via SCEP</source>
-        <translation>El certificado se renovó mediante SCEP</translation>
+        <translation type="vanished">El certificado se renovó mediante SCEP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4162"/>
         <source>CRL retrieved successfully via SCEP</source>
-        <translation>CRL obtenida correctamente mediante SCEP</translation>
+        <translation type="vanished">CRL obtenida correctamente mediante SCEP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4507"/>
+        <location filename="../mainwindow.cpp" line="3575"/>
         <source>failed to get revocation information: %1</source>
         <translation>Error al obtener la información de revocación: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4695"/>
+        <location filename="../mainwindow.cpp" line="3763"/>
         <source>failed to log in to the RegServer</source>
         <translation>Error al iniciar sesión en el servidor REG</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4800"/>
+        <location filename="../mainwindow.cpp" line="3868"/>
         <source>The certificate is revoked</source>
         <translation>El certificado se ha revocado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4897"/>
-        <location filename="../mainwindow.cpp" line="4971"/>
-        <location filename="../mainwindow.cpp" line="5156"/>
-        <location filename="../mainwindow.cpp" line="5234"/>
-        <location filename="../mainwindow.cpp" line="5301"/>
-        <location filename="../mainwindow.cpp" line="5371"/>
-        <location filename="../mainwindow.cpp" line="5441"/>
-        <location filename="../mainwindow.cpp" line="5643"/>
-        <location filename="../mainwindow.cpp" line="5712"/>
+        <location filename="../mainwindow.cpp" line="3965"/>
+        <location filename="../mainwindow.cpp" line="4039"/>
+        <location filename="../mainwindow.cpp" line="4224"/>
+        <location filename="../mainwindow.cpp" line="4302"/>
+        <location filename="../mainwindow.cpp" line="4369"/>
+        <location filename="../mainwindow.cpp" line="4439"/>
+        <location filename="../mainwindow.cpp" line="4509"/>
+        <location filename="../mainwindow.cpp" line="4711"/>
+        <location filename="../mainwindow.cpp" line="4780"/>
         <source>There is no data</source>
         <translation>No hay datos</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5123"/>
+        <location filename="../mainwindow.cpp" line="4191"/>
         <source>Expire</source>
         <translation>Fecha de caducidad</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5215"/>
-        <location filename="../mainwindow.cpp" line="5284"/>
+        <location filename="../mainwindow.cpp" line="4283"/>
+        <location filename="../mainwindow.cpp" line="4352"/>
         <source>CRLDP</source>
         <translation>CRLDP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5284"/>
+        <location filename="../mainwindow.cpp" line="4352"/>
         <source>Cert</source>
         <translation>Certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5284"/>
-        <location filename="../mainwindow.cpp" line="5695"/>
+        <location filename="../mainwindow.cpp" line="4352"/>
+        <location filename="../mainwindow.cpp" line="4763"/>
         <source>Serial</source>
         <translation>Número de serie</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5284"/>
+        <location filename="../mainwindow.cpp" line="4352"/>
         <source>RevokeDate</source>
         <translation>Fecha de revocación</translation>
     </message>
@@ -3679,15 +3653,15 @@
         <translation type="vanished">SSN</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5354"/>
-        <location filename="../mainwindow.cpp" line="5533"/>
+        <location filename="../mainwindow.cpp" line="4422"/>
+        <location filename="../mainwindow.cpp" line="4601"/>
         <source>Email</source>
         <translation>Correo electrónico</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5424"/>
-        <location filename="../mainwindow.cpp" line="5488"/>
-        <location filename="../mainwindow.cpp" line="5533"/>
+        <location filename="../mainwindow.cpp" line="4492"/>
+        <location filename="../mainwindow.cpp" line="4556"/>
+        <location filename="../mainwindow.cpp" line="4601"/>
         <source>Type</source>
         <translation>Tipo</translation>
     </message>
@@ -3704,18 +3678,18 @@
         <translation type="vanished">Contraseña</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5574"/>
-        <location filename="../mainwindow.cpp" line="5626"/>
+        <location filename="../mainwindow.cpp" line="4642"/>
+        <location filename="../mainwindow.cpp" line="4694"/>
         <source>Kind</source>
         <translation>Tipo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5626"/>
+        <location filename="../mainwindow.cpp" line="4694"/>
         <source>Operation</source>
         <translation>Función</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5626"/>
+        <location filename="../mainwindow.cpp" line="4694"/>
         <source>UserName</source>
         <translation>Nombre de usuario</translation>
     </message>
@@ -3724,12 +3698,12 @@
         <translation type="vanished">MAC</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5695"/>
+        <location filename="../mainwindow.cpp" line="4763"/>
         <source>SrcHash</source>
         <translation>Hash de origen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5695"/>
+        <location filename="../mainwindow.cpp" line="4763"/>
         <source>Policy</source>
         <translation>Directiva</translation>
     </message>
@@ -3784,18 +3758,18 @@
         <translation type="vanished">Acerca de CertMan</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1604"/>
+        <location filename="../mainwindow.cpp" line="1610"/>
         <source>RootCA cannot be revoked</source>
         <translation>No se puede revocar una RootCA</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2295"/>
-        <location filename="../mainwindow.cpp" line="2429"/>
+        <location filename="../mainwindow.cpp" line="2301"/>
+        <location filename="../mainwindow.cpp" line="2435"/>
         <source>Password required</source>
         <translation>Se requiere contraseña</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2407"/>
+        <location filename="../mainwindow.cpp" line="2413"/>
         <source>Please enter your current password first</source>
         <translation>Primero introduzca la contraseña actual</translation>
     </message>
@@ -3865,88 +3839,88 @@
         <translation type="vanished">Se abrió CertMan</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1244"/>
+        <location filename="../mainwindow.cpp" line="1250"/>
         <source>Database is not connected</source>
         <translation>Base de datos no conectada</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1273"/>
-        <location filename="../mainwindow.cpp" line="1285"/>
-        <location filename="../mainwindow.cpp" line="1299"/>
-        <location filename="../mainwindow.cpp" line="1321"/>
-        <location filename="../mainwindow.cpp" line="1333"/>
-        <location filename="../mainwindow.cpp" line="1346"/>
-        <location filename="../mainwindow.cpp" line="1365"/>
-        <location filename="../mainwindow.cpp" line="1382"/>
-        <location filename="../mainwindow.cpp" line="1400"/>
-        <location filename="../mainwindow.cpp" line="1418"/>
-        <location filename="../mainwindow.cpp" line="1442"/>
-        <location filename="../mainwindow.cpp" line="1460"/>
-        <location filename="../mainwindow.cpp" line="1510"/>
-        <location filename="../mainwindow.cpp" line="1552"/>
-        <location filename="../mainwindow.cpp" line="1579"/>
-        <location filename="../mainwindow.cpp" line="1617"/>
-        <location filename="../mainwindow.cpp" line="1629"/>
-        <location filename="../mainwindow.cpp" line="1643"/>
-        <location filename="../mainwindow.cpp" line="1657"/>
-        <location filename="../mainwindow.cpp" line="1674"/>
-        <location filename="../mainwindow.cpp" line="1692"/>
-        <location filename="../mainwindow.cpp" line="1716"/>
-        <location filename="../mainwindow.cpp" line="1738"/>
-        <location filename="../mainwindow.cpp" line="1757"/>
-        <location filename="../mainwindow.cpp" line="1780"/>
-        <location filename="../mainwindow.cpp" line="1824"/>
-        <location filename="../mainwindow.cpp" line="1846"/>
-        <location filename="../mainwindow.cpp" line="1868"/>
-        <location filename="../mainwindow.cpp" line="1907"/>
-        <location filename="../mainwindow.cpp" line="1928"/>
-        <location filename="../mainwindow.cpp" line="1947"/>
-        <location filename="../mainwindow.cpp" line="1960"/>
-        <location filename="../mainwindow.cpp" line="1973"/>
-        <location filename="../mainwindow.cpp" line="1986"/>
-        <location filename="../mainwindow.cpp" line="1999"/>
-        <location filename="../mainwindow.cpp" line="2012"/>
-        <location filename="../mainwindow.cpp" line="2025"/>
-        <location filename="../mainwindow.cpp" line="2070"/>
-        <location filename="../mainwindow.cpp" line="2101"/>
-        <location filename="../mainwindow.cpp" line="2131"/>
-        <location filename="../mainwindow.cpp" line="2167"/>
-        <location filename="../mainwindow.cpp" line="2201"/>
-        <location filename="../mainwindow.cpp" line="2527"/>
-        <location filename="../mainwindow.cpp" line="2557"/>
-        <location filename="../mainwindow.cpp" line="2587"/>
-        <location filename="../mainwindow.cpp" line="2613"/>
-        <location filename="../mainwindow.cpp" line="2641"/>
-        <location filename="../mainwindow.cpp" line="2701"/>
-        <location filename="../mainwindow.cpp" line="2727"/>
-        <location filename="../mainwindow.cpp" line="2761"/>
-        <location filename="../mainwindow.cpp" line="2783"/>
-        <location filename="../mainwindow.cpp" line="2809"/>
-        <location filename="../mainwindow.cpp" line="2826"/>
-        <location filename="../mainwindow.cpp" line="2858"/>
-        <location filename="../mainwindow.cpp" line="2870"/>
-        <location filename="../mainwindow.cpp" line="4211"/>
-        <location filename="../mainwindow.cpp" line="4231"/>
-        <location filename="../mainwindow.cpp" line="4251"/>
-        <location filename="../mainwindow.cpp" line="4271"/>
-        <location filename="../mainwindow.cpp" line="4291"/>
-        <location filename="../mainwindow.cpp" line="4311"/>
-        <location filename="../mainwindow.cpp" line="4331"/>
-        <location filename="../mainwindow.cpp" line="4351"/>
-        <location filename="../mainwindow.cpp" line="4371"/>
-        <location filename="../mainwindow.cpp" line="4390"/>
-        <location filename="../mainwindow.cpp" line="4409"/>
-        <location filename="../mainwindow.cpp" line="4428"/>
+        <location filename="../mainwindow.cpp" line="1279"/>
+        <location filename="../mainwindow.cpp" line="1291"/>
+        <location filename="../mainwindow.cpp" line="1305"/>
+        <location filename="../mainwindow.cpp" line="1327"/>
+        <location filename="../mainwindow.cpp" line="1339"/>
+        <location filename="../mainwindow.cpp" line="1352"/>
+        <location filename="../mainwindow.cpp" line="1371"/>
+        <location filename="../mainwindow.cpp" line="1388"/>
+        <location filename="../mainwindow.cpp" line="1406"/>
+        <location filename="../mainwindow.cpp" line="1424"/>
+        <location filename="../mainwindow.cpp" line="1448"/>
+        <location filename="../mainwindow.cpp" line="1466"/>
+        <location filename="../mainwindow.cpp" line="1516"/>
+        <location filename="../mainwindow.cpp" line="1558"/>
+        <location filename="../mainwindow.cpp" line="1585"/>
+        <location filename="../mainwindow.cpp" line="1623"/>
+        <location filename="../mainwindow.cpp" line="1635"/>
+        <location filename="../mainwindow.cpp" line="1649"/>
+        <location filename="../mainwindow.cpp" line="1663"/>
+        <location filename="../mainwindow.cpp" line="1680"/>
+        <location filename="../mainwindow.cpp" line="1698"/>
+        <location filename="../mainwindow.cpp" line="1722"/>
+        <location filename="../mainwindow.cpp" line="1744"/>
+        <location filename="../mainwindow.cpp" line="1763"/>
+        <location filename="../mainwindow.cpp" line="1786"/>
+        <location filename="../mainwindow.cpp" line="1830"/>
+        <location filename="../mainwindow.cpp" line="1852"/>
+        <location filename="../mainwindow.cpp" line="1874"/>
+        <location filename="../mainwindow.cpp" line="1913"/>
+        <location filename="../mainwindow.cpp" line="1934"/>
+        <location filename="../mainwindow.cpp" line="1953"/>
+        <location filename="../mainwindow.cpp" line="1966"/>
+        <location filename="../mainwindow.cpp" line="1979"/>
+        <location filename="../mainwindow.cpp" line="1992"/>
+        <location filename="../mainwindow.cpp" line="2005"/>
+        <location filename="../mainwindow.cpp" line="2018"/>
+        <location filename="../mainwindow.cpp" line="2031"/>
+        <location filename="../mainwindow.cpp" line="2076"/>
+        <location filename="../mainwindow.cpp" line="2107"/>
+        <location filename="../mainwindow.cpp" line="2137"/>
+        <location filename="../mainwindow.cpp" line="2173"/>
+        <location filename="../mainwindow.cpp" line="2207"/>
+        <location filename="../mainwindow.cpp" line="2533"/>
+        <location filename="../mainwindow.cpp" line="2563"/>
+        <location filename="../mainwindow.cpp" line="2593"/>
+        <location filename="../mainwindow.cpp" line="2619"/>
+        <location filename="../mainwindow.cpp" line="2647"/>
+        <location filename="../mainwindow.cpp" line="2707"/>
+        <location filename="../mainwindow.cpp" line="2733"/>
+        <location filename="../mainwindow.cpp" line="2767"/>
+        <location filename="../mainwindow.cpp" line="2789"/>
+        <location filename="../mainwindow.cpp" line="2815"/>
+        <location filename="../mainwindow.cpp" line="2832"/>
+        <location filename="../mainwindow.cpp" line="2864"/>
+        <location filename="../mainwindow.cpp" line="2876"/>
+        <location filename="../mainwindow.cpp" line="3279"/>
+        <location filename="../mainwindow.cpp" line="3299"/>
+        <location filename="../mainwindow.cpp" line="3319"/>
+        <location filename="../mainwindow.cpp" line="3339"/>
+        <location filename="../mainwindow.cpp" line="3359"/>
+        <location filename="../mainwindow.cpp" line="3379"/>
+        <location filename="../mainwindow.cpp" line="3399"/>
+        <location filename="../mainwindow.cpp" line="3419"/>
+        <location filename="../mainwindow.cpp" line="3439"/>
+        <location filename="../mainwindow.cpp" line="3458"/>
+        <location filename="../mainwindow.cpp" line="3477"/>
+        <location filename="../mainwindow.cpp" line="3496"/>
         <source>The database is not connected.</source>
         <translation>Base de datos no conectada</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1586"/>
+        <location filename="../mainwindow.cpp" line="1592"/>
         <source>There is no certificate selected</source>
         <translation>No hay ningún certificado seleccionado.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1592"/>
+        <location filename="../mainwindow.cpp" line="1598"/>
         <source>Select a certificate</source>
         <translation>Seleccione el certificado</translation>
     </message>
@@ -3959,13 +3933,13 @@
         <translation type="vanished">Error al decodificar la respuesta: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4679"/>
-        <location filename="../mainwindow.cpp" line="4778"/>
+        <location filename="../mainwindow.cpp" line="3747"/>
+        <location filename="../mainwindow.cpp" line="3846"/>
         <source>There is no user</source>
         <translation>No hay usuarios</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5574"/>
+        <location filename="../mainwindow.cpp" line="4642"/>
         <source>Value</source>
         <translation>Valor</translation>
     </message>
@@ -3976,8 +3950,8 @@
     <message>
         <location filename="../mainwindow.cpp" line="156"/>
         <location filename="../mainwindow.cpp" line="968"/>
-        <location filename="../mainwindow.cpp" line="1205"/>
-        <location filename="../mainwindow.cpp" line="1220"/>
+        <location filename="../mainwindow.cpp" line="1211"/>
+        <location filename="../mainwindow.cpp" line="1226"/>
         <source>Database is already open</source>
         <translation>El archivo de base de datos ya está abierto</translation>
     </message>
@@ -4157,7 +4131,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="495"/>
         <location filename="../mainwindow.cpp" line="973"/>
-        <location filename="../mainwindow.cpp" line="2287"/>
+        <location filename="../mainwindow.cpp" line="2293"/>
         <source>Set private key password</source>
         <translation>Establecer contraseña de clave privada</translation>
     </message>
@@ -4168,7 +4142,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="503"/>
-        <location filename="../mainwindow.cpp" line="2418"/>
+        <location filename="../mainwindow.cpp" line="2424"/>
         <source>Change private key password</source>
         <translation>Cambiar contraseña de clave privada</translation>
     </message>
@@ -4444,17 +4418,17 @@
         <translation type="vanished">CertStudio está abierto</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1248"/>
+        <location filename="../mainwindow.cpp" line="1254"/>
         <source>Do you want to close the database?</source>
         <translation>¿Desea cerrar la base de datos?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2591"/>
+        <location filename="../mainwindow.cpp" line="2597"/>
         <source>Are you sure you want to delete this certificate profile?</source>
         <translation>¿Desea eliminar el perfil de certificado?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2617"/>
+        <location filename="../mainwindow.cpp" line="2623"/>
         <source>Are you sure you want to delete this CRL profile?</source>
         <translation>¿Desea eliminar este perfil de CRL?</translation>
     </message>
@@ -4463,37 +4437,37 @@
         <translation type="vanished">¿Realmente desea eliminar el certificado?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2705"/>
+        <location filename="../mainwindow.cpp" line="2711"/>
         <source>Are you sure you want to delete this CRL?</source>
         <translation>¿Desea eliminar la CRL?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2731"/>
+        <location filename="../mainwindow.cpp" line="2737"/>
         <source>Are you sure you want to delete this key pair?</source>
         <translation>¿Desea eliminar este par de claves?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2765"/>
+        <location filename="../mainwindow.cpp" line="2771"/>
         <source>Are you sure you want to delete this request?</source>
         <translation>¿Desea eliminar esta solicitud?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2787"/>
+        <location filename="../mainwindow.cpp" line="2793"/>
         <source>Are you sure you want to delete this user?</source>
         <translation>¿Desea eliminar el usuario?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2830"/>
+        <location filename="../mainwindow.cpp" line="2836"/>
         <source>Are you sure you want to delete this signer?</source>
         <translation>¿Desea eliminar el firmante?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4196"/>
+        <location filename="../mainwindow.cpp" line="3264"/>
         <source>Start logging</source>
         <translation>Se inició el registro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4203"/>
+        <location filename="../mainwindow.cpp" line="3271"/>
         <source>Stop logging</source>
         <translation>Se detuvo el registro</translation>
     </message>
@@ -4506,7 +4480,7 @@
         <translation type="vanished">Error al obtener la información de revocación: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5021"/>
+        <location filename="../mainwindow.cpp" line="4089"/>
         <source>NotBefore</source>
         <translation>Válido desde</translation>
     </message>
@@ -4537,7 +4511,7 @@
         <translation type="vanished">La base de datos no está conectada.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1255"/>
+        <location filename="../mainwindow.cpp" line="1261"/>
         <source>Database is closed</source>
         <translation>Se cerró la base de datos.</translation>
     </message>
@@ -4546,7 +4520,7 @@
         <translation type="vanished">¿Realmente desea quitarlo?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2387"/>
+        <location filename="../mainwindow.cpp" line="2393"/>
         <source>Database is not opened</source>
         <translation>La base de datos no está abierta</translation>
     </message>
@@ -4555,8 +4529,8 @@
         <translation type="vanished">La clave privada ya tiene configurado el cifrado.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2272"/>
-        <location filename="../mainwindow.cpp" line="2393"/>
+        <location filename="../mainwindow.cpp" line="2278"/>
+        <location filename="../mainwindow.cpp" line="2399"/>
         <source>There is no license</source>
         <translation>No hay licencia</translation>
     </message>
@@ -4577,7 +4551,7 @@
         <translation>Preguntas y respuestas</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1469"/>
+        <location filename="../mainwindow.cpp" line="1475"/>
         <source>There is no certificate profile</source>
         <translation>No hay perfil de certificado</translation>
     </message>
@@ -4612,8 +4586,8 @@
         <translation type="vanished">La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="5073"/>
-        <location filename="../mainwindow.cpp" line="5215"/>
+        <location filename="../mainwindow.cpp" line="4141"/>
+        <location filename="../mainwindow.cpp" line="4283"/>
         <source>ThisUpdate</source>
         <translation>Esta actualización</translation>
     </message>
@@ -4626,7 +4600,7 @@
         <translation type="vanished">Cambiar contraseña de clave privada</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2373"/>
+        <location filename="../mainwindow.cpp" line="2379"/>
         <source>Password set successfully</source>
         <translation>Contraseña establecida correctamente</translation>
     </message>
@@ -4635,7 +4609,7 @@
         <translation type="vanished">Las claves privadas no están cifradas</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2515"/>
+        <location filename="../mainwindow.cpp" line="2521"/>
         <source>Password changed successfully</source>
         <translation>Contraseña cambiada correctamente</translation>
     </message>
@@ -4715,17 +4689,17 @@
         <translation>Lista de revocación</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="481"/>
+        <location filename="../make_crl_dlg.cpp" line="482"/>
         <source>Serial</source>
         <translation>Número de serie</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="481"/>
+        <location filename="../make_crl_dlg.cpp" line="482"/>
         <source>Reason</source>
         <translation>Motivo</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="481"/>
+        <location filename="../make_crl_dlg.cpp" line="482"/>
         <source>Date</source>
         <translation>Fecha</translation>
     </message>
@@ -4760,22 +4734,22 @@
         <translation>No se puede usar el hash SM3 del perfil (%1:%2)</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="248"/>
+        <location filename="../make_crl_dlg.cpp" line="249"/>
         <source>Invalid Extensions: %1</source>
         <translation>Campos de extensión no válidos: %1</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="296"/>
+        <location filename="../make_crl_dlg.cpp" line="297"/>
         <source>No PKCS11 settings</source>
         <translation>PKCS11 no está configurado</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="308"/>
+        <location filename="../make_crl_dlg.cpp" line="309"/>
         <source>PKCS11 library was not loaded</source>
         <translation>La biblioteca PKCS11 no está cargada</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="317"/>
+        <location filename="../make_crl_dlg.cpp" line="318"/>
         <source>Failed to open a PKCS11 session: %1</source>
         <translation>Error al abrir la sesión PKCS11: %1</translation>
     </message>
@@ -4788,12 +4762,12 @@
         <translation type="vanished">Error al obtener la sesión: %1</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="368"/>
+        <location filename="../make_crl_dlg.cpp" line="369"/>
         <source>failed to make CRL: %1</source>
         <translation>Error al crear la CRL: %1</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="375"/>
+        <location filename="../make_crl_dlg.cpp" line="376"/>
         <source>failed to get CRL information: %1</source>
         <translation>Error al obtener la información de la CSR: %1</translation>
     </message>
@@ -4802,38 +4776,38 @@
         <translation type="vanished">Error al obtener la información de la CSR [%1]</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="393"/>
+        <location filename="../make_crl_dlg.cpp" line="394"/>
         <source>Failed to save DB : %1</source>
         <translation>Error al guardar en la BD: %1</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="415"/>
+        <location filename="../make_crl_dlg.cpp" line="416"/>
         <source>CRL has been generated</source>
         <translation>Se generó la CRL</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="490"/>
+        <location filename="../make_crl_dlg.cpp" line="491"/>
         <source>Select a CA certificate from CA Man</source>
         <translation>Seleccione el certificado de CA en la gestión de CA</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="491"/>
+        <location filename="../make_crl_dlg.cpp" line="492"/>
         <source>Key pair description</source>
         <translation>Descripción del par de claves</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="492"/>
-        <location filename="../make_crl_dlg.cpp" line="494"/>
+        <location filename="../make_crl_dlg.cpp" line="493"/>
+        <location filename="../make_crl_dlg.cpp" line="495"/>
         <source>Num</source>
         <translation>Número</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="493"/>
+        <location filename="../make_crl_dlg.cpp" line="494"/>
         <source>Profile Name</source>
         <translation>Nombre del perfil</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="585"/>
+        <location filename="../make_crl_dlg.cpp" line="586"/>
         <source>No profile selected</source>
         <translation>No hay ningún perfil seleccionado</translation>
     </message>
@@ -4842,17 +4816,17 @@
         <translation type="vanished">Seleccione el par de claves en la gestión de CA</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="515"/>
+        <location filename="../make_crl_dlg.cpp" line="516"/>
         <source>Select a profile from Profile Man</source>
         <translation>Seleccionar perfil en la gestión de perfiles</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="559"/>
+        <location filename="../make_crl_dlg.cpp" line="560"/>
         <source>Select CA certificate</source>
         <translation>Seleccione el certificado de CA</translation>
     </message>
     <message>
-        <location filename="../make_crl_dlg.cpp" line="571"/>
+        <location filename="../make_crl_dlg.cpp" line="572"/>
         <source>Select a profile</source>
         <translation>Seleccione el perfil</translation>
     </message>
@@ -6703,22 +6677,22 @@
     </message>
     <message>
         <location filename="../make_req_dlg.cpp" line="291"/>
-        <location filename="../make_req_dlg.cpp" line="533"/>
+        <location filename="../make_req_dlg.cpp" line="539"/>
         <source>No PKCS11 settings</source>
         <translation>PKCS11 no está configurado</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="380"/>
+        <location filename="../make_req_dlg.cpp" line="386"/>
         <source>failed to generate key pair: %1</source>
         <translation>Error al generar el par de claves [%1]</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="414"/>
+        <location filename="../make_req_dlg.cpp" line="420"/>
         <source>Please enter a name</source>
         <translation>Introduzca el nombre</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="423"/>
+        <location filename="../make_req_dlg.cpp" line="429"/>
         <source>Please enter a DN</source>
         <translation>Introduzca el DN</translation>
     </message>
@@ -6727,12 +6701,12 @@
         <translation type="vanished">Error al generar el par de claves: %1</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="471"/>
+        <location filename="../make_req_dlg.cpp" line="477"/>
         <source>Please select a keypair</source>
         <translation>Seleccione el par de claves</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="546"/>
+        <location filename="../make_req_dlg.cpp" line="552"/>
         <source>PKCS11 library was not loaded</source>
         <translation>La biblioteca PKCS11 no está cargada</translation>
     </message>
@@ -6746,68 +6720,68 @@
         <translation>Seleccione un mecanismo</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="524"/>
+        <location filename="../make_req_dlg.cpp" line="530"/>
         <source>Invalid Extensions: %1</source>
         <translation>Campos de extensión no válidos: %1</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="554"/>
+        <location filename="../make_req_dlg.cpp" line="560"/>
         <source>Failed to open a PKCS11 session: %1</source>
         <translation>Error al abrir la sesión PKCS11: %1</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="634"/>
+        <location filename="../make_req_dlg.cpp" line="640"/>
         <source>Failed to create CSR : %1</source>
         <translation>Error al generar la CSR: %1</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="656"/>
+        <location filename="../make_req_dlg.cpp" line="662"/>
         <source>Failed to save DB : %1</source>
         <translation>Error al guardar en la BD: %1</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="677"/>
+        <location filename="../make_req_dlg.cpp" line="683"/>
         <source>CSR created</source>
         <translation>Se generó la CSR</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="918"/>
+        <location filename="../make_req_dlg.cpp" line="924"/>
         <source>No profile selected</source>
         <translation>No hay ningún perfil seleccionado</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="994"/>
+        <location filename="../make_req_dlg.cpp" line="1000"/>
         <source>Request Name</source>
         <translation>Nombre del solicitante</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="995"/>
+        <location filename="../make_req_dlg.cpp" line="1001"/>
         <source>Select a keypair from CA Man</source>
         <translation>Seleccione el par de claves en la gestión de CA</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="996"/>
+        <location filename="../make_req_dlg.cpp" line="1002"/>
         <source>Distinguished Name</source>
         <translation>Nombre distintivo</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="997"/>
-        <location filename="../make_req_dlg.cpp" line="998"/>
+        <location filename="../make_req_dlg.cpp" line="1003"/>
+        <location filename="../make_req_dlg.cpp" line="1004"/>
         <source>String value</source>
         <translation>Valor de cadena</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="999"/>
+        <location filename="../make_req_dlg.cpp" line="1005"/>
         <source>Num</source>
         <translation>Número</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="1001"/>
+        <location filename="../make_req_dlg.cpp" line="1007"/>
         <source>KeyPair Name</source>
         <translation>Nombre del par de claves</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="1002"/>
+        <location filename="../make_req_dlg.cpp" line="1008"/>
         <source>Key pair description</source>
         <translation>Descripción del par de claves</translation>
     </message>
@@ -6816,7 +6790,7 @@
         <translation type="vanished">Seleccione el certificado en la gestión de CA</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="437"/>
+        <location filename="../make_req_dlg.cpp" line="443"/>
         <source>Please select a profile</source>
         <translation>Seleccione el perfil</translation>
     </message>
@@ -6825,12 +6799,12 @@
         <translation type="vanished">Error al generar la CSR: %1</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="892"/>
+        <location filename="../make_req_dlg.cpp" line="898"/>
         <source>Select KeyPair</source>
         <translation>Seleccione el par de claves</translation>
     </message>
     <message>
-        <location filename="../make_req_dlg.cpp" line="904"/>
+        <location filename="../make_req_dlg.cpp" line="910"/>
         <source>Select a profile</source>
         <translation>Seleccione el perfil</translation>
     </message>
@@ -8591,26 +8565,26 @@
         <translation>Abrir archivo</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4377"/>
-        <location filename="../commons.cpp" line="4382"/>
-        <location filename="../commons.cpp" line="4387"/>
+        <location filename="../commons.cpp" line="4380"/>
+        <location filename="../commons.cpp" line="4385"/>
+        <location filename="../commons.cpp" line="4390"/>
         <source>CreationTime</source>
         <translation>Hora de generación</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4425"/>
+        <location filename="../commons.cpp" line="4428"/>
         <source>Parameter</source>
         <translation>Parámetros</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4435"/>
+        <location filename="../commons.cpp" line="4438"/>
         <source>Key Length</source>
         <translation>Longitud de clave</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4428"/>
-        <location filename="../commons.cpp" line="4430"/>
-        <location filename="../commons.cpp" line="4432"/>
+        <location filename="../commons.cpp" line="4431"/>
+        <location filename="../commons.cpp" line="4433"/>
+        <location filename="../commons.cpp" line="4435"/>
         <source>Named Curve</source>
         <translation>Nombre de la curva</translation>
     </message>
@@ -9006,22 +8980,22 @@
         <translation>La biblioteca PKCS11 no está cargada</translation>
     </message>
     <message>
-        <location filename="../renew_cert_dlg.cpp" line="352"/>
+        <location filename="../renew_cert_dlg.cpp" line="355"/>
         <source>failed to make certificate: %1</source>
         <translation>Error al crear el certificado: %1</translation>
     </message>
     <message>
-        <location filename="../renew_cert_dlg.cpp" line="360"/>
+        <location filename="../renew_cert_dlg.cpp" line="363"/>
         <source>failed to get certificate information: %1</source>
         <translation>Error al obtener la información del certificado: %1</translation>
     </message>
     <message>
-        <location filename="../renew_cert_dlg.cpp" line="428"/>
+        <location filename="../renew_cert_dlg.cpp" line="431"/>
         <source>Certificate renewal was successful</source>
         <translation>Certificado renovado correctamente</translation>
     </message>
     <message>
-        <location filename="../renew_cert_dlg.cpp" line="433"/>
+        <location filename="../renew_cert_dlg.cpp" line="436"/>
         <source>failed to renew certificate: %1</source>
         <translation>Error al renovar el certificado: %1</translation>
     </message>
