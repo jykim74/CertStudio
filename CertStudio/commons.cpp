@@ -2756,6 +2756,21 @@ int createRSAPrivateKeyP11( JP11_CTX *pCTX, const QString& strLabel, const BIN *
     sTemplate[uCount].ulValueLen = sizeof( bTrue );
     uCount++;
 
+    sTemplate[uCount].type = CKA_PRIVATE;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_SENSITIVE;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_SIGN;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
     CK_OBJECT_HANDLE hObject = 0;
 
     rv = JS_PKCS11_CreateObject( pCTX, sTemplate, uCount, &hObject );
@@ -2944,6 +2959,21 @@ int createECPrivateKeyP11( JP11_CTX *pCTX, const QString& strLabel, const BIN *p
     sTemplate[uCount].ulValueLen = sizeof( bTrue );
     uCount++;
 
+    sTemplate[uCount].type = CKA_PRIVATE;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_SENSITIVE;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_SIGN;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
     CK_OBJECT_HANDLE hObject = 0;
 
     rv = JS_PKCS11_CreateObject( pCTX, sTemplate, uCount, &hObject );
@@ -3122,6 +3152,21 @@ int createEDPrivateKeyP11( JP11_CTX *pCTX, const QString& strLabel, const BIN *p
     }
 
     sTemplate[uCount].type = CKA_TOKEN;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_PRIVATE;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_SENSITIVE;
+    sTemplate[uCount].pValue = &bTrue;
+    sTemplate[uCount].ulValueLen = sizeof( bTrue );
+    uCount++;
+
+    sTemplate[uCount].type = CKA_SIGN;
     sTemplate[uCount].pValue = &bTrue;
     sTemplate[uCount].ulValueLen = sizeof( bTrue );
     uCount++;

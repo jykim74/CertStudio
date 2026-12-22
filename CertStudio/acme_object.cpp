@@ -181,7 +181,7 @@ const QString ACMEObject::getProtectedJSON()
     {
         jObj = json_[kNameProtected].toObject();
         jDoc.setObject( jObj );
-        return jDoc.toJson();
+        return jDoc.toJson(QJsonDocument::Compact);
     }
     else
     {
@@ -198,7 +198,7 @@ const QString ACMEObject::getPayloadJSON()
     {
         jObj = json_[kNamePayload].toObject();
         jDoc.setObject( jObj );
-        return jDoc.toJson();
+        return jDoc.toJson(QJsonDocument::Compact);
     }
     else
     {
@@ -215,7 +215,7 @@ const QString ACMEObject::getSignatureJSON()
     {
         jObj = json_[kNameSignature].toObject();
         jDoc.setObject( jObj );
-        return jDoc.toJson();
+        return jDoc.toJson(QJsonDocument::Compact);
     }
     else
     {
@@ -499,7 +499,7 @@ const QString ACMEObject::getJson()
 
     jDoc.setObject( json_ );
 
-    return jDoc.toJson();
+    return jDoc.toJson(QJsonDocument::Compact);
 }
 
 const QString ACMEObject::getPacketJson()
@@ -515,7 +515,7 @@ const QString ACMEObject::getPacketJson()
 
 end :
 
-    return jDoc.toJson();
+    return jDoc.toJson(QJsonDocument::Compact);
 }
 
 const QString ACMEObject::getObjectPacket( const QJsonObject obj )
@@ -526,7 +526,7 @@ const QString ACMEObject::getObjectPacket( const QJsonObject obj )
 
     QJsonDocument jDoc;
     jDoc.setObject( obj );
-    QString strJson = jDoc.toJson();
+    QString strJson = jDoc.toJson(QJsonDocument::Compact);
 
     JS_BIN_set( &binData, (unsigned char *)strJson.toStdString().c_str(), strJson.length() );
     JS_BIN_encodeBase64URL( &binData, &pValue );
@@ -708,7 +708,7 @@ const QString ACMEObject::getThumbPrint( const BIN *pPub )
 
     objPub = getJWK( pPub, "SHA256" );
     jDoc.setObject( objPub );
-    QString strJson = jDoc.toJson();
+    QString strJson = jDoc.toJson(QJsonDocument::Compact);
 
     JS_BIN_set( &binSrc, (unsigned char *)strJson.toUtf8().toStdString().c_str(), strJson.length() );
     JS_PKI_genHash( "SHA256", &binSrc, &binHash );
@@ -846,7 +846,7 @@ const QString ACMEObject::getJson( QJsonObject obj )
     QJsonDocument jDoc;
     jDoc.setObject( obj );
 
-    strJson = jDoc.toJson();
+    strJson = jDoc.toJson(QJsonDocument::Compact);
     return strJson;
 }
 
@@ -857,6 +857,6 @@ const QString ACMEObject::getJson( QJsonArray arr )
     QJsonDocument jDoc;
     jDoc.setArray( arr );
 
-    strJson = jDoc.toJson();
+    strJson = jDoc.toJson(QJsonDocument::Compact);
     return strJson;
 }

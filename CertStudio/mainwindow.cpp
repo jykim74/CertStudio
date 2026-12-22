@@ -815,17 +815,8 @@ void MainWindow::showRightMenu(QPoint point)
 #ifdef USE_OCSP
             menu.addAction( tr("Check OCSP"), this, &MainWindow::checkOCSP );
 #endif
-
-#ifdef USE_CMP
-            menu.addAction( tr("UpdateWithCMP"), this, &MainWindow::updateCMP );
-            menu.addAction( tr("RevokeWithCMP"), this, &MainWindow::revokeCMP );
-#endif
             menu.addAction( tr("StatusWithReg"), this, &MainWindow::statusByReg );
             menu.addAction( tr("RevokeWithReg"), this, &MainWindow::revokeByReg );
-#ifdef USE_SCEP
-            menu.addAction( tr( "RenewWithSCEP" ), this, &MainWindow::renewSCEP );
-            menu.addAction( tr( "Get CRL with SCEP"), this, &MainWindow::getCRLSCEP );
-#endif
         }
     }
     else if( right_type_ == RightType::TYPE_CRL )
@@ -869,13 +860,6 @@ void MainWindow::showRightMenu(QPoint point)
         int nStatus = item->data(Qt::UserRole).toInt();
         if( nStatus == JS_REC_STATUS_NOT_USED )
             menu.addAction(tr("Make Certificate"), this, &MainWindow::makeCertificate );
-
-        if( manApplet->isENT() )
-        {
-#ifdef USE_SCEP
-            menu.addAction(tr("Issue with SCEP"), this, &MainWindow::issueSCEP );
-#endif
-        }
     }
     else if( right_type_ == RightType::TYPE_CERT_PROFILE )
     {
@@ -905,13 +889,6 @@ void MainWindow::showRightMenu(QPoint point)
         menu.addAction( tr( "Register User"), this, &MainWindow::registerUser );
         menu.addAction(tr("Delete User"), this, &MainWindow::deleteUser );
         menu.addAction(tr("Modify User"), this, &MainWindow::modifyUser );
-
-        if( manApplet->isENT() )
-        {
-#ifdef USE_CMP
-            menu.addAction(tr("Issue with CMP"), this, &MainWindow::issueCMP );
-#endif
-        }
     }
     else if( right_type_ == RightType::TYPE_SIGNER )
     {

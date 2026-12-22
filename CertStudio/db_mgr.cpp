@@ -1077,7 +1077,7 @@ int DBMgr::getUserRecByRefNum( QString strRefNum, UserRec& userRec )
 {
     QList<UserRec> userList;
 
-    QString strQuery = QString( "SELECT * FROM TB_USER WHERE REFNUM = '%1'").arg( strRefNum );
+    QString strQuery = QString( "SELECT * FROM TB_USER WHERE REFNUM = '%1'").arg( strRefNum );    
 
     int iCount = _getUserList( strQuery, userList );
     if( iCount <= 0 ) return JSR_ERR;
