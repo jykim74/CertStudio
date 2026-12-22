@@ -8,6 +8,7 @@
 #include <iostream>
 
 #include "js_define.h"
+#include "js_error.h"
 #include "db_mgr.h"
 #include "cert_rec.h"
 #include "cert_profile_rec.h"
@@ -38,16 +39,16 @@ int DBMgr::open(const QString dbPath)
 
     if( !db_.open() )
     {
-        return -1;
+        return JSR_ERR;
     }
 
     if( db_.isOpen() == false )
-        return -1;
+        return JSR_ERR2;
 
     db_type_ = "QSQLITE";
     db_path_ = dbPath;
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::remoteOpen( const QString strType, const QString strHost, const QString strUserName, const QString strPasswd, const QString strDBName )
@@ -56,7 +57,7 @@ int DBMgr::remoteOpen( const QString strType, const QString strHost, const QStri
     QString strDBHost;
     QStringList hostList = strHost.split( ":" );
 
-    if( hostList.size() < 1 ) return -1;
+    if( hostList.size() < 1 ) return JSR_ERR;
 
     strDBHost = hostList.at(0);
     if( hostList.size() > 1 )
@@ -72,7 +73,7 @@ int DBMgr::remoteOpen( const QString strType, const QString strHost, const QStri
             nPort = 1433;
     }
 
-    if( nPort < 0 ) return -2;
+    if( nPort < 0 ) return JSR_ERR2;
 
 
     db_ = QSqlDatabase::addDatabase( strType );
@@ -84,16 +85,16 @@ int DBMgr::remoteOpen( const QString strType, const QString strHost, const QStri
 
     if( !db_.open() )
     {
-        return -3;
+        return JSR_ERR3;
     }
 
     if( db_.isOpen() == false )
-        return -4;
+        return JSR_ERR4;
 
     db_type_ = strType;
     db_path_ = QString( "%1:%2:%3:%4:%5" ).arg( strDBHost ).arg( nPort ).arg( strDBName ).arg( strUserName ).arg( strPasswd );
 
-    return 0;
+    return JSR_OK;
 }
 
 void DBMgr::close()
@@ -135,12 +136,12 @@ int DBMgr::beginTransaction()
         if( query.exec() == false )
         {
             query.finish();
-            return -1;
+            return JSR_ERR;
         }
     }
 
     query.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::commit()
@@ -151,11 +152,11 @@ int DBMgr::commit()
     if( query.exec() == false )
     {
         query.finish();
-        return -1;
+        return JSR_ERR;
     }
 
     query.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::rollback()
@@ -166,11 +167,11 @@ int DBMgr::rollback()
     if( query.exec() == false )
     {
         query.finish();
-        return -1;
+        return JSR_ERR;
     }
 
     query.finish();
-    return 0;
+    return JSR_OK;
 }
 
 /*
@@ -243,9 +244,7 @@ int DBMgr::_getCertList( QString strQuery, QList<CertRec>& certList )
 
     SQL.finish();
 
-    if( iCount == 0 ) return -1;
-
-    return 0;
+    return iCount;
 }
 
 int DBMgr::getCertCountAll()
@@ -261,7 +260,7 @@ int DBMgr::getCertCountAll()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCRLCountAll()
@@ -277,7 +276,7 @@ int DBMgr::getCRLCountAll()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getKeyPairCountAll()
@@ -293,7 +292,7 @@ int DBMgr::getKeyPairCountAll()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getReqCountAll()
@@ -309,7 +308,7 @@ int DBMgr::getReqCountAll()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCertCount( int nIssuerNum )
@@ -325,7 +324,7 @@ int DBMgr::getCertCount( int nIssuerNum )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCACount()
@@ -341,7 +340,7 @@ int DBMgr::getCACount()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCACount( int nIssuerNum )
@@ -357,7 +356,7 @@ int DBMgr::getCACount( int nIssuerNum )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCRLCount( int nIssuerNum )
@@ -373,7 +372,7 @@ int DBMgr::getCRLCount( int nIssuerNum )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getKeyPairCount( int nStatus )
@@ -391,7 +390,7 @@ int DBMgr::getKeyPairCount( int nStatus )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getReqCount( int nStatus )
@@ -409,7 +408,7 @@ int DBMgr::getReqCount( int nStatus )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getRevokeCount( int nIssuerNum )
@@ -425,7 +424,7 @@ int DBMgr::getRevokeCount( int nIssuerNum )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getUserCount()
@@ -441,7 +440,7 @@ int DBMgr::getUserCount()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getKMSCount()
@@ -457,7 +456,7 @@ int DBMgr::getKMSCount()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getAuditCount()
@@ -473,7 +472,7 @@ int DBMgr::getAuditCount()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getTSPCount()
@@ -489,7 +488,7 @@ int DBMgr::getTSPCount()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCertProfileCount( int nType )
@@ -509,7 +508,7 @@ int DBMgr::getCertProfileCount( int nType )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCRLProfileCount()
@@ -525,7 +524,7 @@ int DBMgr::getCRLProfileCount()
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getStatisticsCount( int nStartTime, int nEndTime, QString strTable )
@@ -558,7 +557,7 @@ int DBMgr::getStatisticsCount( int nStartTime, int nEndTime, QString strTable )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCertSearchCount( int nIssuerNum, QString strTarget, QString strWord )
@@ -581,7 +580,7 @@ int DBMgr::getCertSearchCount( int nIssuerNum, QString strTarget, QString strWor
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCRLSearchCount( int nIssuerNum, QString strTarget, QString strWord )
@@ -604,7 +603,7 @@ int DBMgr::getCRLSearchCount( int nIssuerNum, QString strTarget, QString strWord
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getKeyPairSearchCount( int nStatus, QString strTarget, QString strWord)
@@ -624,7 +623,7 @@ int DBMgr::getKeyPairSearchCount( int nStatus, QString strTarget, QString strWor
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getReqSearchCount( int nStatus, QString strTarget, QString strWord)
@@ -644,7 +643,7 @@ int DBMgr::getReqSearchCount( int nStatus, QString strTarget, QString strWord)
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getRevokeSearchCount( int nIssuerNum, QString strTarget, QString strWord )
@@ -663,7 +662,7 @@ int DBMgr::getRevokeSearchCount( int nIssuerNum, QString strTarget, QString strW
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getUserSearchCount( QString strTarget, QString strWord)
@@ -681,7 +680,7 @@ int DBMgr::getUserSearchCount( QString strTarget, QString strWord)
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getKMSSearchCount( QString strTarget, QString strWord)
@@ -699,7 +698,7 @@ int DBMgr::getKMSSearchCount( QString strTarget, QString strWord)
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getAuditSearchCount( QString strTarget, QString strWord)
@@ -717,7 +716,7 @@ int DBMgr::getAuditSearchCount( QString strTarget, QString strWord)
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getTSPSearchCount( QString strTarget, QString strWord)
@@ -735,7 +734,7 @@ int DBMgr::getTSPSearchCount( QString strTarget, QString strWord)
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR;
 }
 
 int DBMgr::getCACertList( QList<CertRec>& certList )
@@ -786,11 +785,11 @@ int DBMgr::getCertRec( int nNum, CertRec& cert )
     QString strSQL = "";
     strSQL = QString( "SELECT * FROM TB_CERT WHERE NUM = %1").arg( nNum );
 
-    _getCertList( strSQL, certList );
-    if( certList.size() <= 0 ) return -1;
+    int nCount = _getCertList( strSQL, certList );
+    if( nCount <= 0 ) return JSR_ERR;
 
     cert = certList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCertRecByKeyHash( const QString strKeyHash, CertRec& cert )
@@ -799,11 +798,11 @@ int DBMgr::getCertRecByKeyHash( const QString strKeyHash, CertRec& cert )
     QString strSQL = "";
     strSQL = QString( "SELECT * FROM TB_CERT WHERE KEYHASH = '%1'").arg( strKeyHash );
 
-    _getCertList( strSQL, certList );
-    if( certList.size() <= 0 ) return -1;
+    int nCount = _getCertList( strSQL, certList );
+    if( nCount <= 0 ) return JSR_ERR;
 
     cert = certList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCertRecByDNHash( const QString strDNHash, CertRec& cert )
@@ -812,11 +811,11 @@ int DBMgr::getCertRecByDNHash( const QString strDNHash, CertRec& cert )
     QString strSQL = "";
     strSQL = QString( "SELECT * FROM TB_CERT WHERE DNHASH = '%1'").arg( strDNHash );
 
-    _getCertList( strSQL, certList );
-    if( certList.size() <= 0 ) return -1;
+    int nCount = _getCertList( strSQL, certList );
+    if( nCount <= 0 ) return JSR_ERR;
 
     cert = certList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCertRecBySerial( int nIssuerNum, const QString strSerial, CertRec& cert )
@@ -825,11 +824,11 @@ int DBMgr::getCertRecBySerial( int nIssuerNum, const QString strSerial, CertRec&
     QString strSQL = "";
     strSQL = QString( "SELECT * FROM TB_CERT WHERE ISSUERNUM = %1 AND SERIAL = '%2'").arg( nIssuerNum ).arg( strSerial );
 
-    _getCertList( strSQL, certList );
-    if( certList.size() <= 0 ) return -1;
+    int nCount = _getCertList( strSQL, certList );
+    if( nCount <= 0 ) return JSR_ERR;
 
     cert = certList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCertList( int nIssuerNum, QList<CertRec>& certList )
@@ -921,12 +920,12 @@ int DBMgr::getKeyPairRec( int nNum, KeyPairRec& keyPairRec )
     QList<KeyPairRec> keyPairList;
     QString strQuery = QString( "SELECT * FROM TB_KEY_PAIR WHERE NUM = %1" ).arg(nNum);
 
-    _getKeyPairList( strQuery, keyPairList );
-    if( keyPairList.size() <= 0 ) return -1;
+    int iCount = _getKeyPairList( strQuery, keyPairList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     keyPairRec = keyPairList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::_getKeyPairList( QString strQuery, QList<KeyPairRec>& keyPairList )
@@ -961,7 +960,7 @@ int DBMgr::_getKeyPairList( QString strQuery, QList<KeyPairRec>& keyPairList )
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::getAdminRec( int nSeq, AdminRec& adminRec )
@@ -969,11 +968,11 @@ int DBMgr::getAdminRec( int nSeq, AdminRec& adminRec )
     QList<AdminRec> adminList;
     QString strQuery = QString( "SELECT * FROM TB_ADMIN WHERE SEQ = %1" ).arg(nSeq);
 
-    _getAdminList( strQuery, adminList );
-    if( adminList.size() <= 0 ) return -1;
+    int iCount = _getAdminList( strQuery, adminList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     adminRec = adminList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getAdminList( QList<AdminRec>& adminList )
@@ -991,11 +990,11 @@ int DBMgr::getReqRec( int nNum, ReqRec& reqRec )
     QList<ReqRec> reqList;
     QString strQuery = QString( "SELECT * FROM TB_REQ WHERE SEQ = %1" ).arg(nNum);
 
-    _getReqList( strQuery, reqList );
-    if( reqList.size() <= 0 ) return -1;
+    int iCount = _getReqList( strQuery, reqList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     reqRec = reqList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getRevokeRec( int nSeq, RevokeRec& revokeRec )
@@ -1003,11 +1002,11 @@ int DBMgr::getRevokeRec( int nSeq, RevokeRec& revokeRec )
     QList<RevokeRec> revokeList;
     QString strQuery = QString( "SELECT * FROM TB_REVOKED WHERE SEQ = %1").arg(nSeq);
 
-    _getRevokeList( strQuery, revokeList );
-    if( revokeList.size() <= 0 ) return -1;
+    int iCount = _getRevokeList( strQuery, revokeList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     revokeRec = revokeList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getRevokeRecByCertNum( int nCertNum, RevokeRec& revokeRec )
@@ -1015,11 +1014,11 @@ int DBMgr::getRevokeRecByCertNum( int nCertNum, RevokeRec& revokeRec )
     QList<RevokeRec> revokeList;
     QString strQuery = QString( "SELECT * FROM TB_REVOKED WHERE CERTNUM = %1").arg(nCertNum);
 
-    _getRevokeList( strQuery, revokeList );
-    if( revokeList.size() <= 0 ) return -1;
+    int iCount = _getRevokeList( strQuery, revokeList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     revokeRec = revokeList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getRevokeList( int nIssuerNum, QList<RevokeRec>& revokeList )
@@ -1066,12 +1065,12 @@ int DBMgr::getUserRec( int nSeq, UserRec& userRec )
     QList<UserRec> userList;
     QString strQuery = QString( "SELECT * FROM TB_USER WHERE NUM = %1").arg(nSeq);
 
-    _getUserList( strQuery, userList );
-    if( userList.size() <= 0 ) return -1;
+    int iCount = _getUserList( strQuery, userList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     userRec = userList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getUserRecByRefNum( QString strRefNum, UserRec& userRec )
@@ -1080,12 +1079,12 @@ int DBMgr::getUserRecByRefNum( QString strRefNum, UserRec& userRec )
 
     QString strQuery = QString( "SELECT * FROM TB_USER WHERE REFNUM = '%1'").arg( strRefNum );
 
-    _getUserList( strQuery, userList );
-    if( userList.size() <= 0 ) return -1;
+    int iCount = _getUserList( strQuery, userList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     userRec = userList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getKMSRec( int nSeq, KMSRec& kmsRec )
@@ -1093,12 +1092,12 @@ int DBMgr::getKMSRec( int nSeq, KMSRec& kmsRec )
     QList<KMSRec> kmsList;
     QString strQuery = QString( "SELECT * FROM TB_KMS WHERE SEQ = %1").arg(nSeq);
 
-    _getKMSList( strQuery, kmsList );
-    if( kmsList.size() <= 0 ) return -1;
+    int iCount = _getKMSList( strQuery, kmsList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     kmsRec = kmsList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getAuditRec( int nSeq, AuditRec& auditRec )
@@ -1106,13 +1105,13 @@ int DBMgr::getAuditRec( int nSeq, AuditRec& auditRec )
     QList<AuditRec> auditList;
     QString strQuery = QString( "SELECT * FROM TB_AUDIT WHERE SEQ = %1").arg(nSeq);
 
-    _getAuditList( strQuery, auditList );
+    int iCount = _getAuditList( strQuery, auditList );
 
-    if( auditList.size() <= 0 ) return -1;
+    if( iCount <= 0 ) return JSR_ERR;
 
     auditRec = auditList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getUserList( QList<UserRec>& userList )
@@ -1235,12 +1234,12 @@ int DBMgr::getSignerRec( int nNum, SignerRec& signerRec )
     QList<SignerRec> signerList;
     QString strQuery = QString( "SELECT * FROM TB_SIGNER WHERE NUM = %1").arg( nNum );
 
-    _getSignerList( strQuery, signerList );
-    if( signerList.size() <= 0 ) return -1;
+    int iCount = _getSignerList( strQuery, signerList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     signerRec = signerList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getSignerRecByDNHash( int nType, const QString strDNHash, SignerRec& signerRec )
@@ -1249,12 +1248,12 @@ int DBMgr::getSignerRecByDNHash( int nType, const QString strDNHash, SignerRec& 
     QString strQuery = QString( "SELECT * FROM TB_SIGNER WHERE DNHASH = '%1' AND TYPE = %2")
                            .arg( strDNHash ).arg( nType );
 
-    _getSignerList( strQuery, signerList );
-    if( signerList.size() <= 0 ) return -1;
+    int iCount = _getSignerList( strQuery, signerList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     signerRec = signerList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getTSPRec( int nSeq, TSPRec& tspRec )
@@ -1262,12 +1261,12 @@ int DBMgr::getTSPRec( int nSeq, TSPRec& tspRec )
     QList<TSPRec> tspList;
     QString strQuery = QString( "SELECT * FROM TB_TSP WHERE SEQ = %1").arg( nSeq );
 
-    _getTSPList( strQuery, tspList );
-    if( tspList.size() <= 0 ) return -1;
+    int iCount = _getTSPList( strQuery, tspList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     tspRec = tspList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCRLRec(int nNum, CRLRec &crlRec)
@@ -1275,11 +1274,11 @@ int DBMgr::getCRLRec(int nNum, CRLRec &crlRec)
     QList<CRLRec> crlList;
     QString strQuery = QString( "SELECT * FROM TB_CRL WHERE NUM = %1").arg(nNum);
 
-    _getCRLList( strQuery, crlList );
-    if( crlList.size() <= 0 ) return -1;
+    int iCount = _getCRLList( strQuery, crlList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     crlRec = crlList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getLatestCRLRec( int nIssuerNum, CRLRec& crlRec )
@@ -1289,11 +1288,11 @@ int DBMgr::getLatestCRLRec( int nIssuerNum, CRLRec& crlRec )
                                "NUM, REGTIME, ISSUERNUM, SIGNALG, THISUPDATE, NEXTUPDATE, CRLDP, CRL "
                                "FROM TB_CRL WHERE ISSUERNUM = %1 ORDER BY num DESC LIMIT 1").arg(nIssuerNum);
 
-    _getCRLList( strQuery, crlList );
-    if( crlList.size() <= 0 ) return -1;
+    int iCount = _getCRLList( strQuery, crlList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     crlRec = crlList.at(0);
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getReqList( int nStatus, QList<ReqRec>& reqList )
@@ -1363,11 +1362,12 @@ int DBMgr::_getReqList( QString strQuery, QList<ReqRec>& reqList )
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::getCRLDPListFromCert( int nIssuerNum, QList<QString>& crldpList )
 {
+    int iCount = 0;
     QString strQuery = QString( "SELECT DISTINCT(CRLDP) FROM TB_CERT WHERE ISSUERNUM = %1").arg( nIssuerNum );
 
     QSqlQuery SQL(strQuery);
@@ -1381,11 +1381,12 @@ int DBMgr::getCRLDPListFromCert( int nIssuerNum, QList<QString>& crldpList )
         strCRLDP = SQL.value( nPosCRLDP ).toString();
 
         crldpList.append( strCRLDP );
+        iCount++;
     }
 
     SQL.finish();
 
-    return 0;
+    return iCount;
 }
 
 int DBMgr::addKeyPairRec(KeyPairRec& keyPair)
@@ -1396,7 +1397,7 @@ int DBMgr::addKeyPairRec(KeyPairRec& keyPair)
     if( keyPair.getNum() < 0 )
     {
         int nSeq = getNextVal( "TB_KEY_PAIR" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         keyPair.setNum( nSeq );
     }
@@ -1418,11 +1419,11 @@ int DBMgr::addKeyPairRec(KeyPairRec& keyPair)
     {
         query.finish();
 //        qDebug() << query.lastError();
-        return -2;
+        return JSR_ERR2;
     }
 
     query.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addReqRec( ReqRec& reqRec )
@@ -1433,7 +1434,7 @@ int DBMgr::addReqRec( ReqRec& reqRec )
     if( reqRec.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_REQ" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         reqRec.setSeq( nSeq );
     }
@@ -1455,11 +1456,11 @@ int DBMgr::addReqRec( ReqRec& reqRec )
     {
         query.finish();
 //        qDebug() << query.lastError().text();
-        return  -2;
+        return  JSR_ERR2;
     }
 
     query.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCertProfileList( QList<CertProfileRec>& certProfileList )
@@ -1485,12 +1486,12 @@ int DBMgr::getCertProfileRec( int nNum, CertProfileRec& certProfile )
 
     QList<CertProfileRec> certProfileList;
 
-    _getCertProfileList( strSQL, certProfileList );
-    if( certProfileList.size() <= 0 ) return -1;
+    int iCount = _getCertProfileList( strSQL, certProfileList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     certProfile = certProfileList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getCRLProfileRec( int nNum, CRLProfileRec& crlProfile )
@@ -1500,12 +1501,12 @@ int DBMgr::getCRLProfileRec( int nNum, CRLProfileRec& crlProfile )
 
     QList<CRLProfileRec> crlProfileList;
 
-    _getCRLProfileList( strSQL, crlProfileList );
-    if( crlProfileList.size() <= 0 ) return -1;
+    int iCount = _getCRLProfileList( strSQL, crlProfileList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     crlProfile = crlProfileList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::_getCertProfileList( QString strQuery, QList<CertProfileRec>& certProfileList )
@@ -1542,7 +1543,7 @@ int DBMgr::_getCertProfileList( QString strQuery, QList<CertProfileRec>& certPro
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::getCRLList( int nIssuerNum, QList<CRLRec>& crlList )
@@ -1607,7 +1608,7 @@ int DBMgr::_getCRLList( QString strQuery, QList<CRLRec>& crlList )
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::getCRLProfileList(QList<CRLProfileRec>& crlProfileList)
@@ -1645,7 +1646,7 @@ int DBMgr::_getCRLProfileList( QString strQuery, QList<CRLProfileRec>& crlProfil
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getRevokeList( QString strQuery, QList<RevokeRec>& revokeList )
@@ -1678,7 +1679,7 @@ int DBMgr::_getRevokeList( QString strQuery, QList<RevokeRec>& revokeList )
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::getCertProfileExtensionList( int nProfileNum, QList<ProfileExtRec>& profileExtList )
@@ -1721,11 +1722,12 @@ int DBMgr::_getProfileExtensionList( QString strQuery, QList<ProfileExtRec>& pro
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getUserList( QString strQuery, QList<UserRec>& userList )
 {
+    int iCount = 0;
     QSqlQuery   SQL( strQuery );
 
     int nPosNum = SQL.record().indexOf( "NUM" );
@@ -1751,10 +1753,11 @@ int DBMgr::_getUserList( QString strQuery, QList<UserRec>& userList )
         user.setAuthCode( SQL.value(nPosAuthCode).toString());
 
         userList.append( user );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getSignerList( QString strQuery, QList<SignerRec>& signerList )
@@ -1785,10 +1788,11 @@ int DBMgr::_getSignerList( QString strQuery, QList<SignerRec>& signerList )
         signer.setInfo( SQL.value(nPosInfo).toString());
 
         signerList.append( signer );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getKMSList( QString strQuery, QList<KMSRec>& kmsList )
@@ -1817,10 +1821,11 @@ int DBMgr::_getKMSList( QString strQuery, QList<KMSRec>& kmsList )
         kms.setInfo( SQL.value(nPosInfo).toString());
 
         kmsList.append( kms );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getKMSAttribList( QString strQuery, QList<KMSAttribRec>& kmsAttribList )
@@ -1841,10 +1846,11 @@ int DBMgr::_getKMSAttribList( QString strQuery, QList<KMSAttribRec>& kmsAttribLi
         kmsAttrib.setValue( SQL.value(nPosValue).toString());
 
         kmsAttribList.append( kmsAttrib );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getAuditList( QString strQuery, QList<AuditRec>& auditList )
@@ -1873,14 +1879,16 @@ int DBMgr::_getAuditList( QString strQuery, QList<AuditRec>& auditList )
         audit.setMAC( SQL.value(nPosMAC).toString());
 
         auditList.append( audit );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getTSPList( QString strQuery, QList<TSPRec>& tspList )
 {
+    int iCount = 0;
     QSqlQuery   SQL(strQuery);
 
     int nPosSeq = SQL.record().indexOf( "SEQ" );
@@ -1904,14 +1912,16 @@ int DBMgr::_getTSPList( QString strQuery, QList<TSPRec>& tspList )
         tsp.setData( SQL.value(nPosData).toString());
 
         tspList.append( tsp );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getAdminList( QString strQuery, QList<AdminRec>& adminList )
 {
+    int iCount = 0;
     QSqlQuery   SQL(strQuery);
 
     int nPosSeq = SQL.record().indexOf( "SEQ" );
@@ -1933,14 +1943,16 @@ int DBMgr::_getAdminList( QString strQuery, QList<AdminRec>& adminList )
         admin.setEmail( SQL.value(nPosEmail).toString());
 
         adminList.append( admin );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
 
 int DBMgr::_getConfigList( QString strQuery, QList<ConfigRec>& configList )
 {
+    int iCount = 0;
     QSqlQuery   SQL(strQuery);
 
     int nPosNum = SQL.record().indexOf( "Num" );
@@ -1957,33 +1969,12 @@ int DBMgr::_getConfigList( QString strQuery, QList<ConfigRec>& configList )
         config.setValue( SQL.value( nPosValue).toString());
 
         configList.append( config );
+        iCount++;
     }
 
     SQL.finish();
-    return 0;
+    return iCount;
 }
-
-/*
-int DBMgr::getSeq( QString strTable )
-{
-    int nSeq = -1;
-
-    QString strSQL;
-    strSQL.sprintf( "SELECT SEQ FROM SQLITE_SEQUENCE WHERE NAME = '%s'", strTable.toStdString().c_str() );
-    QSqlQuery query( strSQL );
-
-    int nPosSeq = query.record().indexOf( "SEQ" );
-
-    while( query.next() )
-    {
-        nSeq = query.value(nPosSeq).toInt();
-        break;
-    }
-
-    query.finish();
-    return nSeq;
-}
-*/
 
 int DBMgr::getNextVal( const QString strTable )
 {
@@ -1998,7 +1989,7 @@ int DBMgr::getNextVal( const QString strTable )
     {
 //        qDebug() << sqlQuery.lastError().text();
         subQuery.finish();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.prepare( "SELECT SEQ FROM TB_SEQ WHERE NAME = ?" );
@@ -2007,7 +1998,7 @@ int DBMgr::getNextVal( const QString strTable )
     {
 //        qDebug() << sqlQuery.lastError().text();
         sqlQuery.finish();
-        return -1;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
@@ -2029,7 +2020,7 @@ int DBMgr::getLastVal( const QString strTable )
     {
 //        qDebug() << sqlQuery.lastError().text();
         sqlQuery.finish();
-        return -1;
+        return JSR_ERR;
     }
 
     nPosSeq = sqlQuery.record().indexOf( "SEQ" );
@@ -2048,7 +2039,7 @@ int DBMgr::getLastVal( const QString strTable )
         {
             inQuery.finish();
 //            qDebug() << inQuery.lastError().text();
-            return -1;
+            return JSR_ERR2;
         }
 
         inQuery.finish();
@@ -2066,7 +2057,7 @@ int DBMgr::addCertRec( CertRec& certRec )
     if( certRec.getNum() < 0 )
     {
         int nSeq = getNextVal( "TB_CERT" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         certRec.setNum( nSeq );
     }
@@ -2098,11 +2089,11 @@ int DBMgr::addCertRec( CertRec& certRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modKeyPairStatus( int nNum, int nStatus )
@@ -2117,11 +2108,11 @@ int DBMgr::modKeyPairStatus( int nNum, int nStatus )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modKeyPairPrivate( int nNum, const QString strPrivate )
@@ -2136,11 +2127,11 @@ int DBMgr::modKeyPairPrivate( int nNum, const QString strPrivate )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modReqStatus( int nSeq, int nStatus )
@@ -2155,12 +2146,12 @@ int DBMgr::modReqStatus( int nSeq, int nStatus )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modCertStatus( int nNum, int nStatus )
@@ -2175,11 +2166,11 @@ int DBMgr::modCertStatus( int nNum, int nStatus )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modCertProfileRec( int nProfileNum, CertProfileRec profileRec )
@@ -2211,11 +2202,11 @@ int DBMgr::modCertProfileRec( int nProfileNum, CertProfileRec profileRec )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modCRLProfileRec( int nProfileNum, CRLProfileRec profileRec )
@@ -2241,11 +2232,11 @@ int DBMgr::modCRLProfileRec( int nProfileNum, CRLProfileRec profileRec )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modUserRec( int nSeq, UserRec userRec )
@@ -2273,11 +2264,11 @@ int DBMgr::modUserRec( int nSeq, UserRec userRec )
     {
         sqlQuery.finish();
         //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::modAdminRec( int nSeq, AdminRec adminRec )
@@ -2303,11 +2294,11 @@ int DBMgr::modAdminRec( int nSeq, AdminRec adminRec )
     {
         sqlQuery.finish();
 //        qDebug() << sqlQuery.lastError();
-        return -1;
+        return JSR_ERR;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addCRLRec( CRLRec& crlRec )
@@ -2318,7 +2309,7 @@ int DBMgr::addCRLRec( CRLRec& crlRec )
     if( crlRec.getNum() < 0 )
     {
         int nSeq = getNextVal( "TB_CRL" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
         crlRec.setNum( nSeq );
     }
 
@@ -2339,12 +2330,12 @@ int DBMgr::addCRLRec( CRLRec& crlRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addCertProfileRec( CertProfileRec& certProfileRec )
@@ -2365,8 +2356,10 @@ int DBMgr::addCertProfileRec( CertProfileRec& certProfileRec )
     sqlQuery.bindValue( i++, certProfileRec.getHash() );
     sqlQuery.bindValue( i++, certProfileRec.getDNTemplate() );
 
-    sqlQuery.exec();
-    return 0;
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::addCRLProfileRec( CRLProfileRec& crlProfileRec )
@@ -2385,8 +2378,10 @@ int DBMgr::addCRLProfileRec( CRLProfileRec& crlProfileRec )
     sqlQuery.bindValue( i++, (long long)crlProfileRec.getNextUpdate());
     sqlQuery.bindValue( i++, crlProfileRec.getHash());
 
-    sqlQuery.exec();
-    return 0;
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::getCertProfileNextNum()
@@ -2433,7 +2428,7 @@ int DBMgr::addCertProfileExtension( ProfileExtRec& profileExtension )
     if( profileExtension.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_CERT_PROFILE_EXTENSION" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         profileExtension.setSeq( nSeq );
     }
@@ -2452,12 +2447,12 @@ int DBMgr::addCertProfileExtension( ProfileExtRec& profileExtension )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addCRLProfileExtension( ProfileExtRec& profileExtension )
@@ -2468,7 +2463,7 @@ int DBMgr::addCRLProfileExtension( ProfileExtRec& profileExtension )
     if( profileExtension.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_CRL_PROFILE_EXTENSION" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         profileExtension.setSeq( nSeq );
     }
@@ -2487,12 +2482,12 @@ int DBMgr::addCRLProfileExtension( ProfileExtRec& profileExtension )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 
@@ -2504,7 +2499,7 @@ int DBMgr::addRevokeRec( RevokeRec& revokeRec )
     if( revokeRec.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_REVOKED" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         revokeRec.setSeq( nSeq );
     }
@@ -2525,12 +2520,12 @@ int DBMgr::addRevokeRec( RevokeRec& revokeRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addUserRec(UserRec &userRec)
@@ -2541,7 +2536,7 @@ int DBMgr::addUserRec(UserRec &userRec)
     if( userRec.getNum() < 0 )
     {
         int nSeq = getNextVal( "TB_USER" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         userRec.setNum( nSeq );
     }
@@ -2563,11 +2558,11 @@ int DBMgr::addUserRec(UserRec &userRec)
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addSignerRec( SignerRec& signerRec )
@@ -2578,7 +2573,7 @@ int DBMgr::addSignerRec( SignerRec& signerRec )
     if( signerRec.getNum() < 0 )
     {
         int nSeq = getNextVal( "TB_SIGNER" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         signerRec.setNum( nSeq );
     }
@@ -2600,12 +2595,12 @@ int DBMgr::addSignerRec( SignerRec& signerRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addKMSRec( KMSRec& kmsRec )
@@ -2616,7 +2611,7 @@ int DBMgr::addKMSRec( KMSRec& kmsRec )
     if( kmsRec.getSeq() < 0 )
     {
         int nSeq = getNextVal("TB_KMS");
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         kmsRec.setSeq( nSeq );
     }
@@ -2637,12 +2632,12 @@ int DBMgr::addKMSRec( KMSRec& kmsRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addAuditRec( AuditRec& auditRec )
@@ -2653,7 +2648,7 @@ int DBMgr::addAuditRec( AuditRec& auditRec )
     if( auditRec.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_AUDIT" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         auditRec.setSeq( nSeq );
     }
@@ -2674,12 +2669,12 @@ int DBMgr::addAuditRec( AuditRec& auditRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addAdminRec( AdminRec& adminRec )
@@ -2690,7 +2685,7 @@ int DBMgr::addAdminRec( AdminRec& adminRec )
     if( adminRec.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_ADMIN" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         adminRec.setSeq( nSeq );
     }
@@ -2710,11 +2705,11 @@ int DBMgr::addAdminRec( AdminRec& adminRec )
     {
 //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::addTSPRec( TSPRec& tspRec )
@@ -2725,7 +2720,7 @@ int DBMgr::addTSPRec( TSPRec& tspRec )
     if( tspRec.getSeq() < 0 )
     {
         int nSeq = getNextVal( "TB_TSP" );
-        if( nSeq < 0 ) return -1;
+        if( nSeq < 0 ) return JSR_ERR;
 
         tspRec.setSeq( nSeq );
     }
@@ -2746,11 +2741,11 @@ int DBMgr::addTSPRec( TSPRec& tspRec )
     {
         //        qDebug() << sqlQuery.lastError();
         sqlQuery.finish();
-        return -2;
+        return JSR_ERR2;
     }
 
     sqlQuery.finish();
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::delCertProfile( int nNum )
@@ -2759,8 +2754,10 @@ int DBMgr::delCertProfile( int nNum )
     sqlQuery.prepare( "DELETE FROM TB_CERT_PROFILE WHERE NUM = ?");
 
     sqlQuery.bindValue( 0, nNum );
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
 
-    return sqlQuery.exec();
+    return JSR_OK;
 }
 
 int DBMgr::delCRLProfile( int nNum )
@@ -2770,7 +2767,10 @@ int DBMgr::delCRLProfile( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delCertProfileExtensionList( int nProfileNum )
@@ -2780,7 +2780,10 @@ int DBMgr::delCertProfileExtensionList( int nProfileNum )
 
     sqlQuery.bindValue( 0, nProfileNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delCertProfileExtension( int nProfileNum, const QString strSN )
@@ -2791,7 +2794,10 @@ int DBMgr::delCertProfileExtension( int nProfileNum, const QString strSN )
     sqlQuery.bindValue( 0, nProfileNum );
     sqlQuery.bindValue( 1, strSN );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delCRLProfileExtensionList( int nProfileNum )
@@ -2801,7 +2807,10 @@ int DBMgr::delCRLProfileExtensionList( int nProfileNum )
 
     sqlQuery.bindValue( 0, nProfileNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delCRLProfileExtension( int nProfileNum, const QString strSN )
@@ -2812,7 +2821,10 @@ int DBMgr::delCRLProfileExtension( int nProfileNum, const QString strSN )
     sqlQuery.bindValue( 0, nProfileNum );
     sqlQuery.bindValue( 1, strSN );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 
@@ -2823,7 +2835,10 @@ int DBMgr::delCertRec( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delCRLRec( int nNum )
@@ -2833,7 +2848,10 @@ int DBMgr::delCRLRec( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delKeyPairRec(int nNum)
@@ -2842,7 +2860,10 @@ int DBMgr::delKeyPairRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_KEY_PAIR WHERE NUM = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delReqRec(int nNum)
@@ -2851,7 +2872,10 @@ int DBMgr::delReqRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_REQ WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delRevokeRec( int nNum )
@@ -2860,7 +2884,10 @@ int DBMgr::delRevokeRec( int nNum )
     sqlQuery.prepare( "DELETE FROM TB_REVOKED WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delUserRec(int nNum)
@@ -2869,7 +2896,10 @@ int DBMgr::delUserRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_USER WHERE NUM = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delSignerRec(int nNum)
@@ -2878,7 +2908,10 @@ int DBMgr::delSignerRec(int nNum)
     sqlQuery.prepare( "DELETE FROM TB_SIGNER WHERE NUM = ?" );
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delKMSRec( int nSeq )
@@ -2887,7 +2920,10 @@ int DBMgr::delKMSRec( int nSeq )
     sqlQuery.prepare( "DELETE FROM TB_KMS WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nSeq );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delAdminRec( int nSeq )
@@ -2896,7 +2932,10 @@ int DBMgr::delAdminRec( int nSeq )
     sqlQuery.prepare( "DELETE FROM TB_ADMIN WHERE SEQ = ?" );
     sqlQuery.bindValue( 0, nSeq );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::addConfigRec( ConfigRec& configRec )
@@ -2919,7 +2958,10 @@ int DBMgr::addConfigRec( ConfigRec& configRec )
     sqlQuery.bindValue( i++, configRec.getName() );
     sqlQuery.bindValue( i++, configRec.getValue() );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::delConfigRec( int nNum )
@@ -2929,7 +2971,10 @@ int DBMgr::delConfigRec( int nNum )
 
     sqlQuery.bindValue( 0, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::modConfigRec( int nNum, ConfigRec configRec )
@@ -2947,7 +2992,10 @@ int DBMgr::modConfigRec( int nNum, ConfigRec configRec )
     sqlQuery.bindValue( i++, configRec.getValue() );
     sqlQuery.bindValue( i++, nNum );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::modConfigRec( int nKind, const QString strName, const QString strValue )
@@ -2963,7 +3011,10 @@ int DBMgr::modConfigRec( int nKind, const QString strName, const QString strValu
     sqlQuery.bindValue( i++, strValue );
     sqlQuery.bindValue( i++, strName );
 
-    return sqlQuery.exec();
+    if( sqlQuery.exec() == false )
+        return JSR_ERR;
+
+    return JSR_OK;
 }
 
 int DBMgr::getConfigRec( int nNum, ConfigRec& configRec )
@@ -2971,12 +3022,12 @@ int DBMgr::getConfigRec( int nNum, ConfigRec& configRec )
     QList<ConfigRec> configList;
     QString strQuery = QString( "SELECT * FROM TB_CONFIG WHERE NUM = %1").arg( nNum );
 
-    _getConfigList( strQuery, configList );
-    if( configList.size() <= 0 ) return -1;
+    int iCount = _getConfigList( strQuery, configList );
+    if( iCount <= 0 ) return JSR_ERR;
 
     configRec = configList.at(0);
 
-    return 0;
+    return JSR_OK;
 }
 
 int DBMgr::getConfigValue( int nKind, const QString& strName, QString& value )
@@ -2989,9 +3040,10 @@ int DBMgr::getConfigValue( int nKind, const QString& strName, QString& value )
     if( SQL.next() )
     {
         value = SQL.value( nPosValue ).toString();
+        return JSR_OK;
     }
 
-    return 0;
+    return JSR_ERR;
 }
 
 int DBMgr::getConfigList( QList<ConfigRec>& configList )
@@ -3011,7 +3063,7 @@ int DBMgr::getConfigList( int nKind, QList<ConfigRec>& configList )
 int DBMgr::getKeyCountReq( int nKeyNum )
 {
     int nCount = -1;
-    if( nKeyNum < 0 ) return -1;
+    if( nKeyNum < 0 ) return JSR_ERR;
 
     QString strSQL = QString("SELECT COUNT(*) FROM TB_REQ WHERE KEY_NUM = %1").arg( nKeyNum );
     QSqlQuery SQL(strSQL);
@@ -3022,13 +3074,13 @@ int DBMgr::getKeyCountReq( int nKeyNum )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR2;
 }
 
 int DBMgr::getKeyCountCert( int nKeyNum )
 {
     int nCount = -1;
-    if( nKeyNum < 0 ) return -1;
+    if( nKeyNum < 0 ) return JSR_ERR;
 
     QString strSQL = QString("SELECT COUNT(*) FROM TB_CERT WHERE KEYNUM = %1").arg( nKeyNum );
     QSqlQuery SQL(strSQL);
@@ -3039,5 +3091,5 @@ int DBMgr::getKeyCountCert( int nKeyNum )
         return nCount;
     }
 
-    return -1;
+    return JSR_ERR2;
 }
