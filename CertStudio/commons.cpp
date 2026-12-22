@@ -1858,9 +1858,9 @@ int getP11Session( void *pP11CTX, int nSlotID, const QString strPIN )
         return ret;
     }
 
-    if( uSlotCnt < 1 || uSlotCnt < nSlotID )
+    if( nSlotID < 0 || nSlotID >= uSlotCnt )
     {
-        if( g_nVerbose ) fprintf( stderr, "there is no slot(%d)\n", uSlotCnt );
+        if( g_nVerbose ) fprintf( stderr, "there is no slot(%d)\n", nSlotID );
         return -1;
     }
 
