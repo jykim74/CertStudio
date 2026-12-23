@@ -2237,10 +2237,7 @@ int genKeyPairWithP11( JP11_CTX *pCTX, QString strName, QString strAlg, QString 
         JECKeyVal   ecKey;
         memset( &ecKey, 0x00, sizeof(ecKey));
 
-        JS_BIN_set( &binKey, binVal.pVal + 3, binVal.nLen - 3 ); // 04+Len(1byte)+04 건너팀
-        JS_BIN_set( &binPubX, &binKey.pVal[0], binKey.nLen/2 );
-        JS_BIN_set( &binPubY, &binKey.pVal[binKey.nLen/2], binKey.nLen/2 );
-
+        JS_PKCS11_getECPointValue( &binVal, &binPubX, &binPubY );
 
         JS_BIN_encodeHex( &binPubX, &pPubX );
         JS_BIN_encodeHex( &binPubY, &pPubY );
