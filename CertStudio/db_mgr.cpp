@@ -27,6 +27,25 @@
 #include "admin_rec.h"
 #include "config_rec.h"
 
+QString escapeString(const QString &value)
+{
+    QString result = value;
+    result.replace("'", "''");
+    return result;
+}
+
+QString escapeLike(const QString &value)
+{
+    QString result = value;
+
+    result.replace("!", "!!");
+    result.replace("%", "!%");
+    result.replace("_", "!_");
+    result.replace("'", "''");
+
+    return result;
+}
+
 DBMgr::DBMgr()
 {
 
@@ -569,7 +588,7 @@ int DBMgr::getCertSearchCount( int nIssuerNum, QString strTarget, QString strWor
 
     if( strTarget != nullptr && strTarget.length() > 1 )
     {
-        strSQL += QString( " AND %1 LIKE '%%2%'" ).arg( strTarget ).arg( strWord );
+        strSQL += QString( " AND %1 LIKE '%%2%'" ).arg( strTarget ).arg( escapeLike(strWord) );
     }
 
     QSqlQuery SQL(strSQL);
@@ -796,7 +815,7 @@ int DBMgr::getCertRecByKeyHash( const QString strKeyHash, CertRec& cert )
 {
     QList<CertRec> certList;
     QString strSQL = "";
-    strSQL = QString( "SELECT * FROM TB_CERT WHERE KEYHASH = '%1'").arg( strKeyHash );
+    strSQL = QString( "SELECT * FROM TB_CERT WHERE KEYHASH = '%1'").arg( escapeString(strKeyHash) );
 
     int nCount = _getCertList( strSQL, certList );
     if( nCount <= 0 ) return JSR_ERR;
@@ -809,7 +828,7 @@ int DBMgr::getCertRecByDNHash( const QString strDNHash, CertRec& cert )
 {
     QList<CertRec> certList;
     QString strSQL = "";
-    strSQL = QString( "SELECT * FROM TB_CERT WHERE DNHASH = '%1'").arg( strDNHash );
+    strSQL = QString( "SELECT * FROM TB_CERT WHERE DNHASH = '%1'").arg( escapeString(strDNHash) );
 
     int nCount = _getCertList( strSQL, certList );
     if( nCount <= 0 ) return JSR_ERR;
@@ -822,7 +841,9 @@ int DBMgr::getCertRecBySerial( int nIssuerNum, const QString strSerial, CertRec&
 {
     QList<CertRec> certList;
     QString strSQL = "";
-    strSQL = QString( "SELECT * FROM TB_CERT WHERE ISSUERNUM = %1 AND SERIAL = '%2'").arg( nIssuerNum ).arg( strSerial );
+    strSQL = QString( "SELECT * FROM TB_CERT WHERE ISSUERNUM = %1 AND SERIAL = '%2'")
+                 .arg( nIssuerNum )
+                 .arg( escapeString(strSerial) );
 
     int nCount = _getCertList( strSQL, certList );
     if( nCount <= 0 ) return JSR_ERR;
@@ -1077,7 +1098,7 @@ int DBMgr::getUserRecByRefNum( QString strRefNum, UserRec& userRec )
 {
     QList<UserRec> userList;
 
-    QString strQuery = QString( "SELECT * FROM TB_USER WHERE REFNUM = '%1'").arg( strRefNum );    
+    QString strQuery = QString( "SELECT * FROM TB_USER WHERE REFNUM = '%1'").arg( escapeString( strRefNum ) );
 
     int iCount = _getUserList( strQuery, userList );
     if( iCount <= 0 ) return JSR_ERR;

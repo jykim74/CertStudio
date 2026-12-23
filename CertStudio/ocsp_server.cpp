@@ -442,7 +442,18 @@ int OCSPServer::readReady()
 
     if( content_len_ > 0 )
     {
-        body_ = client_->readAll();
+        body_.clear();
+
+        while( 1 )
+        {
+            QByteArray readArr = client_->readAll();
+            if( readArr.isEmpty() ) break;
+
+            body_ += readArr;
+
+            if( body_.size() >= content_len_ )
+                break;
+        }
     }
 
     if( path_.compare( "/PING", Qt::CaseInsensitive ) == 0 )
