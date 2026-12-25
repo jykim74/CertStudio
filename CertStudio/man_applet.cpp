@@ -64,7 +64,7 @@ ManApplet::ManApplet(QObject *parent) : QObject(parent)
 
     is_license_ = false;
 
-    memset( &license_info_, 0x00, sizeof(license_info_));
+    memset( &license_, 0x00, sizeof(license_));
 
     is_passwd_ = false;
     pri_passwd_.clear();
@@ -97,6 +97,8 @@ ManApplet::~ManApplet()
 
     if( settings_mgr_ != nullptr ) delete settings_mgr_;
     if( db_mgr_ != nullptr ) delete db_mgr_;
+
+    JS_LCN_resetLicense( &license_ );
 
     if( p11_ctx_ != NULL ) JS_PKCS11_ReleaseLibrary( (JP11_CTX **)&p11_ctx_ );
 }
@@ -319,6 +321,7 @@ int ManApplet::checkLicense()
 
     BIN binLCN = {0,0};
     BIN binEncLCN = {0,0};
+    BIN binPubKey = {0,0};
 
     QString strEmail = settings_mgr_->getEmail();
     QString strLicense = settings_mgr_->getLicense();
@@ -345,7 +348,8 @@ int ManApplet::checkLicense()
     else
         goto end;
 
-    ret = JS_LCN_ParseBIN( &binLCN, &license_info_ );
+//    ret = JS_LCN_ParseBIN( &binLCN, &license_info_ );
+    ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &license_ );
     if( ret != 0 )
     {
 //        elog( QString( "failed to parse license: %1" ).arg( JERR(ret)));
@@ -363,7 +367,9 @@ int ManApplet::checkLicense()
         }
     }
 
-    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_CERT_STUDIO, strSID.toStdString().c_str(), now_t );
+    GetLCNPubKey( &binPubKey );
+//    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_CERT_STUDIO, strSID.toStdString().c_str(), now_t );
+    ret = JS_LCN_isLicenseValid( &license_, &binPubKey, strEmail.toStdString().c_str(), JS_APP_NAME_CERT_STUDIO, strSID.toStdString().c_str(), now_t );
 
     if( ret == JSR_VALID )
     {
@@ -378,6 +384,7 @@ int ManApplet::checkLicense()
 end :
     JS_BIN_reset( &binLCN );
     JS_BIN_reset( &binEncLCN );
+    JS_BIN_reset( &binPubKey );
 
     return is_license_;
 }

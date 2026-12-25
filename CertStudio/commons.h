@@ -273,7 +273,7 @@ enum {
 static QStringList kRemoteDBList = { "MySQL/MariaDB", "PostgreSQL", "Open DB Connectivity(ODBC)" };
 
 const QString GetSystemID();
-
+int GetLCNPubKey( BIN *pPubKey );
 
 
 int transExtInfoFromDBRec( JExtensionInfo *pExtInfo, ProfileExtRec profileExtRec );

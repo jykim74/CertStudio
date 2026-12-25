@@ -127,5 +127,6 @@
         <file>images/logo/CertStudio_64.svg</file>
         <file>CertStudio_64.icns</file>
         <file>CertStudio_64.ico</file>
+        <file>lcn/ECDSA_P256_pub.pem</file>
     </qresource>
 </RCC>
