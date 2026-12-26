@@ -761,16 +761,20 @@ bool TSPServer::isValidBasicAuth( const QString strAuth )
     if( pValue )
     {
         QString strData = pValue;
-        QStringList valList;
+        QString strUser;
+        QString strPass;
 
-        valList = strData.split( ":" );
-        if( valList.size() < 2 )
+        int nPos = strData.indexOf( ":" );
+        if( nPos < 1 )
         {
             JS_free( pValue );
             return false;
         }
 
-        if( valList.at(0) == userid_ && valList.at(1) == passwd_ )
+        strUser = strData.mid( 0, nPos );
+        strPass = strData.mid( nPos + 1 );
+
+        if( strUser == userid_ && strPass == passwd_ )
         {
             JS_free( pValue );
             return true;
