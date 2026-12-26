@@ -581,7 +581,7 @@ void LCNInfoDlg::clickGet()
         ret = getLCN( strEmail, strKey, &binLCN, strErr );
         if( ret != 0 )
         {
-            strErr = tr( "failed to get license %1 : %2").arg( ret ).arg( strErr );
+            strErr = tr( "failed to get license %1 : %2").arg( JERR(ret) ).arg( strErr );
             manApplet->elog( strErr );
             manApplet->warningBox( strErr, this );
             goto end;
@@ -592,7 +592,7 @@ void LCNInfoDlg::clickGet()
     ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &sNewLicense );
     if( ret != 0 )
     {
-        strErr = tr( "failed to parse license file [%1]").arg( ret );
+        strErr = tr( "failed to parse license file [%1]").arg( JERR(ret) );
         manApplet->elog( strErr );
         manApplet->warningBox( strErr, this );
         goto end;
@@ -603,7 +603,7 @@ void LCNInfoDlg::clickGet()
     ret = JS_LCN_isLicenseValid( &sNewLicense, &binPubKey, sNewLicense.sInfo.sUser, JS_APP_NAME_CERT_STUDIO, SID_.toStdString().c_str(), time(NULL) );
     if( ret != JSR_VALID )
     {
-        strErr = tr("The license is invalid: %1").arg(ret);
+        strErr = tr("The license is invalid: %1").arg(JERR(ret));
 
         manApplet->elog( strErr );
         manApplet->warningBox( strErr, this );
