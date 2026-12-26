@@ -221,6 +221,8 @@ bool ACMEStat::isAuthDone()
 {
     QMap<QString, ACMEAuth>::iterator i;
 
+    if( auths_.isEmpty() ) return false;
+
     for( i = auths_.begin(); i != auths_.end(); ++i )
     {
         QString key = i.key();

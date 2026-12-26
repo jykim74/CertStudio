@@ -62,6 +62,7 @@ ACMEServiceDlg::~ACMEServiceDlg()
 void ACMEServiceDlg::initUI()
 {
     mChallValidCheck->setChecked( true );
+    mHostText->setText( "localhost" );
     mPortText->setText( QString("%1").arg( JS_ACME_PORT ));
     mPINText->setText( manApplet->settingsMgr()->PKCS11Pin() );
     mPINLabel->setEnabled( false );
@@ -83,19 +84,20 @@ void ACMEServiceDlg::initialize()
     QStringList listDefault;
 
     if( strDefault.length() > 4 ) listDefault = strDefault.split(":");
-    /* Port:TLS:ProfileNum:CANum:TLSNum:AlwaysValid:HTTP01:DNS01:TLS_ALPN01 */
+    /* Host:Port:TLS:ProfileNum:CANum:TLSNum:AlwaysValid:HTTP01:DNS01:TLS_ALPN01 */
 
-    if( listDefault.size() >= 9 )
+    if( listDefault.size() >= 10 )
     {
-        int nPort = listDefault.at(0).toInt();
-        bool bTLS = listDefault.at(1).toInt();
-        int nProfileNum = listDefault.at(2).toInt();
-        int nCANum = listDefault.at(3).toInt();
-        int nTLSNum = listDefault.at(4).toInt();
-        int bChallValid = listDefault.at(5).toInt();
-        QString strHTTP01 = listDefault.at(6);
-        QString strDNS01 = listDefault.at(7);
-        QString strTLS_ALPN01 = listDefault.at(8);
+        QString strHost = listDefault.at(0);
+        int nPort = listDefault.at(1).toInt();
+        bool bTLS = listDefault.at(2).toInt();
+        int nProfileNum = listDefault.at(3).toInt();
+        int nCANum = listDefault.at(4).toInt();
+        int nTLSNum = listDefault.at(5).toInt();
+        int bChallValid = listDefault.at(6).toInt();
+        QString strHTTP01 = listDefault.at(7);
+        QString strDNS01 = listDefault.at(8);
+        QString strTLS_ALPN01 = listDefault.at(9);
 
         if( nPort > 0 ) mPortText->setText( QString("%1").arg(nPort));
         mTLSGroup->setChecked( bTLS );
@@ -172,6 +174,8 @@ void ACMEServiceDlg::clickStart()
 
     DBMgr* dbMgr = manApplet->dbMgr();
     if( dbMgr == NULL ) return;
+
+    QString strHost = mHostText->text();
     QString strPort = mPortText->text();
 
     bool bP11 = false;
@@ -183,10 +187,16 @@ void ACMEServiceDlg::clickStart()
     QString strESTUserID = mESTUserIDText->text();
     QString strESTPasswd = mESTPasswdText->text();
 
+
     if( acme_srv_ != nullptr )
     {
         manApplet->warningBox( tr("The server has already started."), this );
         return;
+    }
+
+    if( strHost.length() < 1 )
+    {
+        strHost = "localhost";
     }
 
     if( strPort.length() < 1 )
@@ -342,7 +352,7 @@ void ACMEServiceDlg::clickStart()
         acme_srv_->setTLS( &binTLSCert, &binTLSPriKey );
     }
 
-    ret = acme_srv_->startServer( nPort );
+    ret = acme_srv_->startServer( strHost, nPort );
     if( ret != JSR_OK )
     {
         delete acme_srv_;
@@ -356,7 +366,8 @@ void ACMEServiceDlg::clickStart()
     if( mSetDefaultCheck->isChecked() == true )
     {
         /* Port:TLS:ProfileNum:CANum:TLSNum */
-        QString strDefault = QString( "%1:%2:%3:%4:%5:%6:%7:%8:%9" )
+        QString strDefault = QString( "%1:%2:%3:%4:%5:%6:%7:%8:%9:%10" )
+                                 .arg( strHost )
                                  .arg( nPort )
                                  .arg( mTLSGroup->isChecked() )
                                  .arg( nProfileNum )

@@ -106,7 +106,7 @@ public:
     explicit ACMEServer( QObject *parent = nullptr  );
     ~ACMEServer();
 
-    int startServer( int nPort );
+    int startServer( const QString strHost, int nPort );
     void setLogEdit( QPlainTextEdit *pEdit );
     void setCACert( const BIN *pCert );
     void setCANum( int nNum );
@@ -186,6 +186,7 @@ private:
     bool chall_valid_;
     int port_;
     bool est_auth_;
+    QString host_;
     QString est_userid_;
     QString est_passwd_;
     QString pin_;
@@ -202,7 +203,6 @@ private:
     QString method_;
     QString path_;
     QString version_;
-    QString nonce_;
 
     QMap<QString, QString> headers_;
     QByteArray body_;

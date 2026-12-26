@@ -272,16 +272,20 @@ bool ACMEServer::isValidBasicAuth( const QString strAuth )
     if( pValue )
     {
         QString strData = pValue;
-        QStringList valList;
+        QString strUser;
+        QString strPass;
 
-        valList = strData.split( ":" );
-        if( valList.size() < 2 )
+        int nPos = strData.indexOf( ":" );
+        if( nPos < 1 )
         {
             JS_free( pValue );
             return false;
         }
 
-        if( valList.at(0) == est_userid_ && valList.at(1) == est_passwd_ )
+        strUser = strData.mid( 0, nPos );
+        strPass = strData.mid( nPos + 1 );
+
+        if( strUser == est_userid_ && strPass == est_passwd_ )
         {
             JS_free( pValue );
             return true;
@@ -294,7 +298,7 @@ end :
     return false;
 }
 
-int ACMEServer::startServer( int nPort )
+int ACMEServer::startServer( const QString strHost, int nPort )
 {
     if( !this->listen( QHostAddress::Any, nPort) )
     {
@@ -325,6 +329,7 @@ int ACMEServer::startServer( int nPort )
         else
             log( QString( "Listening to port: %1" ).arg( nPort ));
 
+        host_ =  strHost;
         port_ = nPort;
 
         return JSR_OK;
@@ -684,6 +689,7 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
     QByteArray rsp;
     ACMEObject acmeObj;
     QString strNonce;
+    ACMEStat acme_stat;
 
     if( strMethod.compare( "POST", Qt::CaseInsensitive ) == 0 )
     {
@@ -692,27 +698,27 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
         acmeObj.setObjectFromJson( data.data() );
 
         strNonce = acmeObj.getNonce();
-
-        if( strNonce != nonce_ )
-        {
-            elog( QString( "Nonce is wrong [ S:%1 C:%2 ]" ).arg( nonce_ ).arg( strNonce ) );
-            makeErrorRsp( 400, rspJson );
-            rspJDoc.setObject( rspJson );
-            JS_BIN_set( pRsp, (unsigned char *)rspJDoc.toJson().data(), rspJDoc.toJson().length() );
-            return JSR_OK;
-        }
-
         QString strKID = acmeObj.getKID();
-        ACMEStat acme_stat;
+
 
         int count = acme_stats_.count( strKID );
         if( count > 0 )
         {
             acme_stat = acme_stats_[strKID];
+
+            if( strNonce != acme_stat.getNonce() )
+            {
+                elog( QString( "Nonce is wrong [ S:%1 C:%2 ]" ).arg( acme_stat.getNonce() ).arg( strNonce ) );
+                makeErrorRsp( 400, rspJson );
+                rspJDoc.setObject( rspJson );
+                JS_BIN_set( pRsp, (unsigned char *)rspJDoc.toJson().data(), rspJDoc.toJson().length() );
+                return JSR_OK;
+            }
         }
         else
         {
             acme_stats_.insert( strKID, acme_stat );
+            acme_stat.setNonce( getNewNonce() );
         }
 
         acme_stat.setNonce( strNonce );
@@ -757,9 +763,10 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
     }
     else if( strCmd.compare(kACME_NewNonce, Qt::CaseInsensitive ) == 0 )
     {
-        nonce_ = getNewNonce();
-        log( QString( "NewNonce: %1" ).arg( nonce_ ));
-        QString strNonce = QString( "Replay-Nonce: %1" ).arg( nonce_);
+        QString strNewNonce = getNewNonce();
+        log( QString( "NewNonce: %1" ).arg( strNewNonce ));
+        QString strNonce = QString( "Replay-Nonce: %1" ).arg( strNewNonce);
+        acme_stat.setNonce( strNewNonce );
         rspHeaders.append( strNonce );
     }
     else if( strCmd.compare(kACME_NewOrder, Qt::CaseInsensitive ) == 0 && (bPost == true) )
@@ -1145,12 +1152,6 @@ void ACMEServer::incomingConnection( qintptr  socketDescriptor )
 {
     log( "Connecting..." );
 
-
-    if( nonce_.length() < 1 )
-    {
-        nonce_ = getNewNonce();
-    }
-
     if( tls_ == true )
     {
         if( QSslSocket::supportsSsl() == false )
@@ -1466,11 +1467,11 @@ const QString ACMEServer::strACME_URL( const QString strCmd, const QString strID
     QString strBase;
 
     if( tls_ == true )
-        strBase = "https://localhost";
+        strBase = QString( "https://" );
     else
-        strBase = "http://localhost";
+        strBase = QString( "http://" );
 
-    strBase += QString( ":%1" ).arg( port_ );
+    strBase += QString( "%1:%2" ).arg( host_ ).arg( port_ );
 
     QString strURL = QString( "%1/ACME/%2" ).arg( strBase ).arg( strCmd );
 
@@ -1721,6 +1722,8 @@ int ACMEServer::checkDNS_01( const QString strDNS, const QString strCID, const B
         }
 
         pCurList = pStrList;
+        ret = JSR_INVALID;
+
         while( pCurList )
         {
             if( strExpected.compare( pCurList->pStr, Qt::CaseInsensitive ) == 0 )
@@ -1742,6 +1745,8 @@ int ACMEServer::checkDNS_01( const QString strDNS, const QString strCID, const B
         dns.lookup();
 
         QList<QDnsTextRecord> dnsList = dns.textRecords();
+
+        ret = JSR_INVALID;
 
         for( int i = 0; i < dnsList.size(); i++ )
         {
@@ -1863,6 +1868,7 @@ int ACMEServer::checkTLS_ALPN_01( const QString strDNS, const QString strCID, co
         goto end;
     }
 
+    ret = JSR_INVALID;
     pCurList = pExtInfoList;
     while( pCurList )
     {
@@ -2065,7 +2071,7 @@ int ACMEServer::runACME_NewOrder( ACMEObject& acmeObj, QString& orderLink, QJson
 
         ACMEAuth auth;
 
-        JS_BIN_set( &binSrc, (unsigned char *)strID.data(), strID.length() );
+        JS_BIN_set( &binSrc, (unsigned char *)strID.toUtf8().toStdString().c_str(), strID.toUtf8().size() );
         JS_PKI_genHash( "SHA256", &binSrc, &binHash );
         JS_BIN_encodeBase64URL( &binHash, &pURL );
 
