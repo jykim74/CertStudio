@@ -4,7 +4,7 @@
 <context>
     <name>ACMEServer</name>
     <message>
-        <location filename="../acme_server.cpp" line="469"/>
+        <location filename="../acme_server.cpp" line="474"/>
         <source>Invalid Extensions: %1</source>
         <translation>잘못된 확장 필드: %1</translation>
     </message>
@@ -37,15 +37,15 @@
         <translation>ACME 서비스</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="117"/>
+        <location filename="../acme_service_dlg.ui" line="124"/>
         <source>Always treat challenges as valid</source>
         <translation>챌린지를 항상 유효한 것으로 처리</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="130"/>
-        <location filename="../acme_service_dlg.ui" line="541"/>
-        <location filename="../acme_service_dlg.ui" line="605"/>
-        <location filename="../acme_service_dlg.ui" line="689"/>
+        <location filename="../acme_service_dlg.ui" line="117"/>
+        <location filename="../acme_service_dlg.ui" line="551"/>
+        <location filename="../acme_service_dlg.ui" line="615"/>
+        <location filename="../acme_service_dlg.ui" line="699"/>
         <source>Port</source>
         <translation>포트</translation>
     </message>
@@ -58,62 +58,63 @@
         <translation type="vanished">항상 챌린지 유효함</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="146"/>
+        <location filename="../acme_service_dlg.ui" line="156"/>
         <source>Certificate Profile</source>
         <translation>인증서 프로파일</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="175"/>
-        <location filename="../acme_service_dlg.ui" line="345"/>
-        <location filename="../acme_service_dlg.ui" line="912"/>
+        <location filename="../acme_service_dlg.ui" line="185"/>
+        <location filename="../acme_service_dlg.ui" line="355"/>
+        <location filename="../acme_service_dlg.ui" line="922"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="182"/>
-        <location filename="../acme_service_dlg.ui" line="352"/>
-        <location filename="../acme_service_dlg.ui" line="859"/>
+        <location filename="../acme_service_dlg.ui" line="192"/>
+        <location filename="../acme_service_dlg.ui" line="362"/>
+        <location filename="../acme_service_dlg.ui" line="869"/>
         <source>Select</source>
         <translation>선택</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="263"/>
-        <location filename="../acme_service_dlg.ui" line="399"/>
-        <location filename="../acme_service_dlg.ui" line="919"/>
+        <location filename="../acme_service_dlg.ui" line="273"/>
+        <location filename="../acme_service_dlg.ui" line="409"/>
+        <location filename="../acme_service_dlg.ui" line="929"/>
         <source>View</source>
         <translation>보기</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="282"/>
+        <location filename="../acme_service_dlg.ui" line="292"/>
         <source>CA Certificate and Private Key</source>
         <translation>CA 인증서 및 개인키</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="447"/>
+        <location filename="../acme_service_dlg.ui" line="457"/>
         <source>PIN</source>
         <translation>PIN</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="483"/>
+        <location filename="../acme_service_dlg.ui" line="493"/>
         <source>ACME</source>
         <translation>ACME</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="495"/>
+        <location filename="../acme_service_dlg.ui" line="505"/>
         <source>Support HTTP01 Challenge</source>
         <translation>HTTP01 챌린지 지원</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="524"/>
-        <location filename="../acme_service_dlg.ui" line="598"/>
-        <location filename="../acme_service_dlg.ui" line="672"/>
+        <location filename="../acme_service_dlg.ui" line="94"/>
+        <location filename="../acme_service_dlg.ui" line="534"/>
+        <location filename="../acme_service_dlg.ui" line="608"/>
+        <location filename="../acme_service_dlg.ui" line="682"/>
         <source>Host</source>
         <translation>호스트</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="534"/>
-        <location filename="../acme_service_dlg.ui" line="615"/>
-        <location filename="../acme_service_dlg.ui" line="682"/>
+        <location filename="../acme_service_dlg.ui" line="544"/>
+        <location filename="../acme_service_dlg.ui" line="625"/>
+        <location filename="../acme_service_dlg.ui" line="692"/>
         <source>Fixed Server</source>
         <translation>고정 서버</translation>
     </message>
@@ -122,118 +123,118 @@
         <translation type="vanished">서버 고정</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="569"/>
+        <location filename="../acme_service_dlg.ui" line="579"/>
         <source>Support DNS01 Challenge</source>
         <translation>DNS01 챌린지 지원</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="643"/>
+        <location filename="../acme_service_dlg.ui" line="653"/>
         <source>Support TLS ALPN01 Challenge</source>
         <translation>TLS_ALPN01 챌린지 지원</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="712"/>
+        <location filename="../acme_service_dlg.ui" line="722"/>
         <source>EST</source>
         <translation>EST</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="718"/>
+        <location filename="../acme_service_dlg.ui" line="728"/>
         <source>EST Server requires authorization</source>
         <translation>EST 서버는 인증을 요구 합니다</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="747"/>
+        <location filename="../acme_service_dlg.ui" line="757"/>
         <source>Passwd</source>
         <translation>암호</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="754"/>
+        <location filename="../acme_service_dlg.ui" line="764"/>
         <source>UserID</source>
         <translation>사용자 ID</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="796"/>
+        <location filename="../acme_service_dlg.ui" line="806"/>
         <source>TLS Certificate and Private Key</source>
         <translation>TLS 인증서 및 개인키</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="1021"/>
+        <location filename="../acme_service_dlg.ui" line="1031"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.ui" line="1028"/>
+        <location filename="../acme_service_dlg.ui" line="1038"/>
         <source>Log Clear</source>
         <translation>로그 지우기</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="188"/>
+        <location filename="../acme_service_dlg.cpp" line="193"/>
         <source>The server has already started.</source>
         <translation>서버가 이미 시작 되었습니다</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="194"/>
+        <location filename="../acme_service_dlg.cpp" line="204"/>
         <source>Enter a port</source>
         <translation>포트를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="204"/>
+        <location filename="../acme_service_dlg.cpp" line="214"/>
         <source>Enter a userid</source>
         <translation>사용자 ID를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="211"/>
+        <location filename="../acme_service_dlg.cpp" line="221"/>
         <source>Enter a password</source>
         <translation>암호를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="228"/>
-        <location filename="../acme_service_dlg.cpp" line="454"/>
+        <location filename="../acme_service_dlg.cpp" line="238"/>
+        <location filename="../acme_service_dlg.cpp" line="465"/>
         <source>Select a profile</source>
         <translation>프로파일을 선택하세요</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="235"/>
+        <location filename="../acme_service_dlg.cpp" line="245"/>
         <source>failed to get CA certificate</source>
         <translation>CA 인증서 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="242"/>
+        <location filename="../acme_service_dlg.cpp" line="252"/>
         <source>failed to get CA private key</source>
         <translation>CA 개인키 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="260"/>
+        <location filename="../acme_service_dlg.cpp" line="270"/>
         <source>failed to get TLS certificate</source>
         <translation>TLS 인증서 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="267"/>
+        <location filename="../acme_service_dlg.cpp" line="277"/>
         <source>failed to get TLS private key</source>
         <translation>TLS 개인키 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="273"/>
+        <location filename="../acme_service_dlg.cpp" line="283"/>
         <source>TLS does not support PKCS11</source>
         <translation>TLS는 PKCS#11을 지원 하지 않습니다</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="350"/>
+        <location filename="../acme_service_dlg.cpp" line="360"/>
         <source>failed to start server: %1</source>
         <translation>서버 시작에 실패하였습니다: %1</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="401"/>
+        <location filename="../acme_service_dlg.cpp" line="412"/>
         <source>Select CA certificate</source>
         <translation>CA 인증서를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="468"/>
+        <location filename="../acme_service_dlg.cpp" line="479"/>
         <source>No profile selected</source>
         <translation>선택된 프로파일이 없습니다</translation>
     </message>
     <message>
-        <location filename="../acme_service_dlg.cpp" line="494"/>
+        <location filename="../acme_service_dlg.cpp" line="505"/>
         <source>Select TLS Server certificate</source>
         <translation>TLS 서버 인증서를 선택하세요</translation>
     </message>
@@ -2618,7 +2619,7 @@
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="468"/>
-        <location filename="../lcn_info_dlg.cpp" line="562"/>
+        <location filename="../lcn_info_dlg.cpp" line="563"/>
         <source>This service is not yet supported.</source>
         <translation>아직 지원하지 않는 서비스 입니다</translation>
     </message>
@@ -2635,17 +2636,17 @@
         <translation type="vanished">라이선스가 없는 CertStudio 버전입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="568"/>
+        <location filename="../lcn_info_dlg.cpp" line="569"/>
         <source>Please enter an email</source>
         <translation>이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="575"/>
+        <location filename="../lcn_info_dlg.cpp" line="576"/>
         <source>Please enter a license key</source>
         <translation>라이센스 키를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="583"/>
+        <location filename="../lcn_info_dlg.cpp" line="584"/>
         <source>failed to get license %1 : %2</source>
         <translation>라이센스 가져오기 실패 %1 : %2</translation>
     </message>
@@ -2654,12 +2655,12 @@
         <translation type="vanished">라이선스가 유효하지 않습니다 [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="658"/>
+        <location filename="../lcn_info_dlg.cpp" line="657"/>
         <source>An email address is required to issue a free license.</source>
         <translation>무료 라이선스 발급을 위해서 이메일 주소가 필요합니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="663"/>
+        <location filename="../lcn_info_dlg.cpp" line="662"/>
         <source>Would you like to request a free license?</source>
         <translation>무료 라이선스를 요청하겠습니까?</translation>
     </message>
@@ -2673,17 +2674,17 @@
         <translation>%1 에디션입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="669"/>
+        <location filename="../lcn_info_dlg.cpp" line="668"/>
         <source>failed to get free license %1 : %2</source>
         <translation>무료 라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="682"/>
+        <location filename="../lcn_info_dlg.cpp" line="681"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>무료 라이선스가 발급 되었습니다. 다시 시작하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="718"/>
+        <location filename="../lcn_info_dlg.cpp" line="717"/>
         <source>failed to renew the license %1 : %2</source>
         <translation>라이센스 갱신에 실패하였습니다 %1 : %2</translation>
     </message>
@@ -2728,12 +2729,12 @@
         <translation type="vanished">라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="729"/>
+        <location filename="../lcn_info_dlg.cpp" line="728"/>
         <source>Your current license has a longer usage period.</source>
         <translation>현재 라이선스가 사용기간이 더 긴 라이선스 입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="637"/>
+        <location filename="../lcn_info_dlg.cpp" line="640"/>
         <location filename="../lcn_info_dlg.cpp" line="753"/>
         <source>The license has changed. Restart now to apply it?</source>
         <translation>라이선스가 변경 되었습니다. 적용을 위해 다시 시작 하시겠습니까?</translation>
@@ -2743,18 +2744,18 @@
         <translation type="vanished">%1 버전</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="604"/>
-        <location filename="../lcn_info_dlg.cpp" line="742"/>
+        <location filename="../lcn_info_dlg.cpp" line="606"/>
+        <location filename="../lcn_info_dlg.cpp" line="741"/>
         <source>The license is invalid: %1</source>
         <translation>라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="618"/>
+        <location filename="../lcn_info_dlg.cpp" line="620"/>
         <source>Your current license is valid longer than the new one.</source>
         <translation>현재 라이선스의 유효 기간이 새 라이선스보다 깁니다.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="706"/>
+        <location filename="../lcn_info_dlg.cpp" line="705"/>
         <source>There is currently no license.</source>
         <translation>현재 라이선스가 없습니다</translation>
     </message>
@@ -2892,7 +2893,7 @@
         <translation type="vanished">요청서 만들기(&amp;M)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="860"/>
+        <location filename="../mainwindow.cpp" line="851"/>
         <location filename="../mainwindow2.cpp" line="140"/>
         <source>Make Request</source>
         <translation>요청서 만들기</translation>
@@ -2902,7 +2903,7 @@
         <translation type="vanished">사용자 등록(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="905"/>
+        <location filename="../mainwindow.cpp" line="889"/>
         <location filename="../mainwindow2.cpp" line="147"/>
         <source>Register User</source>
         <translation>사용자 등록</translation>
@@ -3197,7 +3198,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="810"/>
-        <location filename="../mainwindow.cpp" line="922"/>
+        <location filename="../mainwindow.cpp" line="899"/>
         <source>View Certificate</source>
         <translation>인증서 보기</translation>
     </message>
@@ -3227,27 +3228,27 @@
         <translation>인증서 상태</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="845"/>
+        <location filename="../mainwindow.cpp" line="836"/>
         <source>Export CRL</source>
         <translation>CRL 내보내기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="846"/>
+        <location filename="../mainwindow.cpp" line="837"/>
         <source>View CRL</source>
         <translation>CRL 보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="847"/>
+        <location filename="../mainwindow.cpp" line="838"/>
         <source>Delete CRL</source>
         <translation>CRL 삭제</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="838"/>
+        <location filename="../mainwindow.cpp" line="829"/>
         <source>Publish CRL</source>
         <translation>CRL 배포하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="852"/>
+        <location filename="../mainwindow.cpp" line="843"/>
         <source>Export PrivateKey</source>
         <translation>개인 키 내보내기</translation>
     </message>
@@ -3256,22 +3257,22 @@
         <translation type="vanished">암호화된 개인키 내보내기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="853"/>
+        <location filename="../mainwindow.cpp" line="844"/>
         <source>Delete KeyPair</source>
         <translation>키 쌍 삭제</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="864"/>
+        <location filename="../mainwindow.cpp" line="855"/>
         <source>Export Request</source>
         <translation>요청서 내보내기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="865"/>
+        <location filename="../mainwindow.cpp" line="856"/>
         <source>Delete Request</source>
         <translation>요청서 삭제하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="871"/>
+        <location filename="../mainwindow.cpp" line="862"/>
         <location filename="../mainwindow2.cpp" line="185"/>
         <source>Make Certificate</source>
         <translation>인증서 만들기</translation>
@@ -3293,12 +3294,12 @@
         <translation type="vanished">CRL 정책 편집하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="906"/>
+        <location filename="../mainwindow.cpp" line="890"/>
         <source>Delete User</source>
         <translation>사용자 삭제하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="918"/>
+        <location filename="../mainwindow.cpp" line="895"/>
         <source>Delete Signer</source>
         <translation>서명자 삭제 하기</translation>
     </message>
@@ -3438,7 +3439,7 @@
         <translation type="vanished">SCEP 발급</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="896"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Edit Admin</source>
         <translation>관리자 수정</translation>
     </message>
@@ -3447,27 +3448,27 @@
         <translation type="vanished">CMP 발급</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="927"/>
+        <location filename="../mainwindow.cpp" line="904"/>
         <source>Activate Key</source>
         <translation>키 활성화</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="928"/>
+        <location filename="../mainwindow.cpp" line="905"/>
         <source>Delete Key</source>
         <translation>키 삭제</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="932"/>
+        <location filename="../mainwindow.cpp" line="909"/>
         <source>Verify Audit</source>
         <translation>감사로그 검증</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="936"/>
+        <location filename="../mainwindow.cpp" line="913"/>
         <source>View TSTInfo</source>
         <translation>TST 정보 보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="937"/>
+        <location filename="../mainwindow.cpp" line="914"/>
         <source>VerifyTSMessage</source>
         <translation>타임스탬프 메세지 검증</translation>
     </message>
@@ -3612,44 +3613,44 @@
         <translation type="vanished">CSR 만들기에 실패 하였습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3949"/>
-        <location filename="../mainwindow.cpp" line="4089"/>
-        <location filename="../mainwindow.cpp" line="4141"/>
-        <location filename="../mainwindow.cpp" line="4191"/>
-        <location filename="../mainwindow.cpp" line="4283"/>
-        <location filename="../mainwindow.cpp" line="4352"/>
-        <location filename="../mainwindow.cpp" line="4422"/>
-        <location filename="../mainwindow.cpp" line="4556"/>
-        <location filename="../mainwindow.cpp" line="4642"/>
+        <location filename="../mainwindow.cpp" line="3926"/>
+        <location filename="../mainwindow.cpp" line="4066"/>
+        <location filename="../mainwindow.cpp" line="4118"/>
+        <location filename="../mainwindow.cpp" line="4168"/>
+        <location filename="../mainwindow.cpp" line="4260"/>
+        <location filename="../mainwindow.cpp" line="4329"/>
+        <location filename="../mainwindow.cpp" line="4399"/>
+        <location filename="../mainwindow.cpp" line="4533"/>
+        <location filename="../mainwindow.cpp" line="4619"/>
         <source>Num</source>
         <translation>번호</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3949"/>
-        <location filename="../mainwindow.cpp" line="4023"/>
-        <location filename="../mainwindow.cpp" line="4422"/>
-        <location filename="../mainwindow.cpp" line="4492"/>
-        <location filename="../mainwindow.cpp" line="4556"/>
-        <location filename="../mainwindow.cpp" line="4694"/>
-        <location filename="../mainwindow.cpp" line="4763"/>
+        <location filename="../mainwindow.cpp" line="3926"/>
+        <location filename="../mainwindow.cpp" line="4000"/>
+        <location filename="../mainwindow.cpp" line="4399"/>
+        <location filename="../mainwindow.cpp" line="4469"/>
+        <location filename="../mainwindow.cpp" line="4533"/>
+        <location filename="../mainwindow.cpp" line="4671"/>
+        <location filename="../mainwindow.cpp" line="4740"/>
         <source>RegTime</source>
         <translation>등록시간</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3949"/>
-        <location filename="../mainwindow.cpp" line="4191"/>
-        <location filename="../mainwindow.cpp" line="4492"/>
+        <location filename="../mainwindow.cpp" line="3926"/>
+        <location filename="../mainwindow.cpp" line="4168"/>
+        <location filename="../mainwindow.cpp" line="4469"/>
         <source>Algorithm</source>
         <translation>알고리즘</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3949"/>
-        <location filename="../mainwindow.cpp" line="4023"/>
-        <location filename="../mainwindow.cpp" line="4089"/>
-        <location filename="../mainwindow.cpp" line="4141"/>
-        <location filename="../mainwindow.cpp" line="4422"/>
-        <location filename="../mainwindow.cpp" line="4601"/>
-        <location filename="../mainwindow.cpp" line="4642"/>
+        <location filename="../mainwindow.cpp" line="3926"/>
+        <location filename="../mainwindow.cpp" line="4000"/>
+        <location filename="../mainwindow.cpp" line="4066"/>
+        <location filename="../mainwindow.cpp" line="4118"/>
+        <location filename="../mainwindow.cpp" line="4399"/>
+        <location filename="../mainwindow.cpp" line="4578"/>
+        <location filename="../mainwindow.cpp" line="4619"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
@@ -3658,19 +3659,19 @@
         <translation type="vanished">파라미터</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4422"/>
-        <location filename="../mainwindow.cpp" line="4492"/>
-        <location filename="../mainwindow.cpp" line="4556"/>
-        <location filename="../mainwindow.cpp" line="4601"/>
+        <location filename="../mainwindow.cpp" line="4399"/>
+        <location filename="../mainwindow.cpp" line="4469"/>
+        <location filename="../mainwindow.cpp" line="4533"/>
+        <location filename="../mainwindow.cpp" line="4578"/>
         <source>Status</source>
         <translation>상태</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4023"/>
-        <location filename="../mainwindow.cpp" line="4492"/>
-        <location filename="../mainwindow.cpp" line="4601"/>
-        <location filename="../mainwindow.cpp" line="4694"/>
-        <location filename="../mainwindow.cpp" line="4763"/>
+        <location filename="../mainwindow.cpp" line="4000"/>
+        <location filename="../mainwindow.cpp" line="4469"/>
+        <location filename="../mainwindow.cpp" line="4578"/>
+        <location filename="../mainwindow.cpp" line="4671"/>
+        <location filename="../mainwindow.cpp" line="4740"/>
         <source>Seq</source>
         <translation>번호</translation>
     </message>
@@ -3679,14 +3680,14 @@
         <translation type="vanished">키</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4023"/>
-        <location filename="../mainwindow.cpp" line="4089"/>
-        <location filename="../mainwindow.cpp" line="4141"/>
+        <location filename="../mainwindow.cpp" line="4000"/>
+        <location filename="../mainwindow.cpp" line="4066"/>
+        <location filename="../mainwindow.cpp" line="4118"/>
         <source>Hash</source>
         <translation>해쉬</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4556"/>
+        <location filename="../mainwindow.cpp" line="4533"/>
         <source>DN</source>
         <translation>DN</translation>
     </message>
@@ -3699,7 +3700,7 @@
         <translation type="vanished">유효기간(시작)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4089"/>
+        <location filename="../mainwindow.cpp" line="4066"/>
         <source>NotAfter</source>
         <translation>유효기간(끝)</translation>
     </message>
@@ -3712,8 +3713,8 @@
         <translation type="vanished">최근 업데이트</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4141"/>
-        <location filename="../mainwindow.cpp" line="4283"/>
+        <location filename="../mainwindow.cpp" line="4118"/>
+        <location filename="../mainwindow.cpp" line="4260"/>
         <source>NextUpdate</source>
         <translation>다음 업데이트</translation>
     </message>
@@ -3722,7 +3723,7 @@
         <translation type="vanished">사용자</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4283"/>
+        <location filename="../mainwindow.cpp" line="4260"/>
         <source>SignAlg</source>
         <translation>서명알고리즘</translation>
     </message>
@@ -3731,7 +3732,7 @@
         <translation type="vanished">발급자</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4191"/>
+        <location filename="../mainwindow.cpp" line="4168"/>
         <source>SubjectDN</source>
         <translation>주체자 DN</translation>
     </message>
@@ -3856,7 +3857,7 @@
         <translation type="vanished">CertMan 메뉴얼</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="855"/>
+        <location filename="../mainwindow.cpp" line="846"/>
         <source>View PublicKey</source>
         <translation>공개키 보기</translation>
     </message>
@@ -3865,7 +3866,7 @@
         <translation type="vanished">CSR</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1016"/>
+        <location filename="../mainwindow.cpp" line="993"/>
         <source>failed to open database: %1</source>
         <translation>데이타 베이스 열기 실패: %1</translation>
     </message>
@@ -3874,33 +3875,33 @@
         <translation type="vanished">데이타(%1) 생성에 성공하였습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1525"/>
+        <location filename="../mainwindow.cpp" line="1502"/>
         <source>No CRL profile available</source>
         <translation>CRL 프로파일이 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1532"/>
-        <location filename="../mainwindow.cpp" line="1565"/>
+        <location filename="../mainwindow.cpp" line="1509"/>
+        <location filename="../mainwindow.cpp" line="1542"/>
         <source>No items selected</source>
         <translation>선택된 아이템이 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1640"/>
+        <location filename="../mainwindow.cpp" line="1617"/>
         <source>Register REG signer</source>
         <translation>REG 서명자 등록하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1654"/>
+        <location filename="../mainwindow.cpp" line="1631"/>
         <source>Register OCSP signer</source>
         <translation>OCSP 서명자 등록하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1702"/>
+        <location filename="../mainwindow.cpp" line="1679"/>
         <source>Are you sure you want to delete this config?</source>
         <translation>정말로 이 설정을 지우겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1802"/>
+        <location filename="../mainwindow.cpp" line="1779"/>
         <source>There is no CA certificate</source>
         <translation>CA 인증서가 없습니다.</translation>
     </message>
@@ -3925,22 +3926,22 @@
         <translation type="vanished">발급자 인증서가 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3102"/>
+        <location filename="../mainwindow.cpp" line="3079"/>
         <source>Key activation failed</source>
         <translation>키 활성 화 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3105"/>
+        <location filename="../mainwindow.cpp" line="3082"/>
         <source>Key activation was successful</source>
         <translation>키 활성화 성공</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3158"/>
+        <location filename="../mainwindow.cpp" line="3135"/>
         <source>Failed to delete key</source>
         <translation>키 삭제 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3161"/>
+        <location filename="../mainwindow.cpp" line="3138"/>
         <source>Key deletion was successful.</source>
         <translation>키 삭제 성공</translation>
     </message>
@@ -3981,12 +3982,12 @@
         <translation type="vanished">인증서가 CMP로 폐기 못 하였습니다 [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3181"/>
+        <location filename="../mainwindow.cpp" line="3158"/>
         <source>MAC verification successful</source>
         <translation>MAC 검증 성공</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3183"/>
+        <location filename="../mainwindow.cpp" line="3160"/>
         <source>MAC verification failed</source>
         <translation>MAC 검증 실패</translation>
     </message>
@@ -4035,7 +4036,7 @@
         <translation type="vanished">CRL 가져오기가 SCEP로 성공 하였습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3566"/>
+        <location filename="../mainwindow.cpp" line="3543"/>
         <source>failed to get certificate information : %1</source>
         <translation>인증서 정보 가져오기 실패하였습니다: %1</translation>
     </message>
@@ -4056,33 +4057,33 @@
         <translation type="vanished">폐기 정보 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3607"/>
+        <location filename="../mainwindow.cpp" line="3584"/>
         <source>There are no OCSP settings</source>
         <translation>OCSP 설정이 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3658"/>
+        <location filename="../mainwindow.cpp" line="3635"/>
         <source>failed to encode request: %1</source>
         <translation>요청서 인코딩 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3671"/>
+        <location filename="../mainwindow.cpp" line="3648"/>
         <source>failed to request [%1]</source>
         <translation>요청하기 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3679"/>
+        <location filename="../mainwindow.cpp" line="3656"/>
         <source>failed to decode response:%1</source>
         <translation>응답 디코딩 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3829"/>
+        <location filename="../mainwindow.cpp" line="3806"/>
         <source>failed to login RegServer</source>
         <translation>REG 서버 로그인 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3769"/>
-        <location filename="../mainwindow.cpp" line="3835"/>
+        <location filename="../mainwindow.cpp" line="3746"/>
+        <location filename="../mainwindow.cpp" line="3812"/>
         <source>There are no REG settings</source>
         <translation>REG 설정이 없습니다</translation>
     </message>
@@ -4148,72 +4149,72 @@
         <translation>ACME 서버 설정</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1074"/>
+        <location filename="../mainwindow.cpp" line="1051"/>
         <source>CertStudio is running</source>
         <translation>CertStudio가 실행 중입니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1814"/>
+        <location filename="../mainwindow.cpp" line="1791"/>
         <source>CRL verification successful</source>
         <translation>CRL 검증 성공</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1818"/>
+        <location filename="../mainwindow.cpp" line="1795"/>
         <source>CRL verification failed: %1</source>
         <translation>CRL 검증 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1891"/>
+        <location filename="../mainwindow.cpp" line="1868"/>
         <source>The HSM private key is not available: %1</source>
         <translation>HSM 개인키를 사용할 수 없습니다: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1899"/>
+        <location filename="../mainwindow.cpp" line="1876"/>
         <source>The KMS private key is not available: %1</source>
         <translation>KMS 개인키를 사용할 수 없습니다: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2049"/>
+        <location filename="../mainwindow.cpp" line="2026"/>
         <source>Cannot read the HSM private key: %1</source>
         <translation>HSM 개인키를 읽을 수 없습니다: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2055"/>
+        <location filename="../mainwindow.cpp" line="2032"/>
         <source>Cannot read the KMS private key: %1</source>
         <translation>KMS 개인키를 읽을 수 없습니다: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2235"/>
+        <location filename="../mainwindow.cpp" line="2212"/>
         <source>cannot read KMIP private key: %1</source>
         <translation>KMIP 개인키를 읽을 수 없습니다: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2272"/>
+        <location filename="../mainwindow.cpp" line="2249"/>
         <source>Database is not open</source>
         <translation>데이타베이스가 열려 있지 않습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2284"/>
+        <location filename="../mainwindow.cpp" line="2261"/>
         <source>Private keys are already encrypted.</source>
         <translation>개인키가 이미 암호화되어 있습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2405"/>
+        <location filename="../mainwindow.cpp" line="2382"/>
         <source>Private keys are not encrypted.</source>
         <translation>개인키가 암호화되어 있지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2546"/>
+        <location filename="../mainwindow.cpp" line="2523"/>
         <source>This is available only in the certificate or CRL list</source>
         <translation>인증서 또는 CRL 목록에서만 사용할 수 있습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2651"/>
+        <location filename="../mainwindow.cpp" line="2628"/>
         <source>Do you want to delete this certificate?</source>
         <translation>이 인증서를 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2671"/>
+        <location filename="../mainwindow.cpp" line="2648"/>
         <source>This certificate cannot be deleted because it has issued certificates or CRLs</source>
         <translation>이 인증서로 발급한 인증서 또는 CRL이 있어 삭제할 수 없습니다</translation>
     </message>
@@ -4262,57 +4263,57 @@
         <translation type="vanished">SCEP로 CRL 가져오기 성공</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3575"/>
+        <location filename="../mainwindow.cpp" line="3552"/>
         <source>failed to get revocation information: %1</source>
         <translation>폐기 정보 가져오기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3763"/>
+        <location filename="../mainwindow.cpp" line="3740"/>
         <source>failed to log in to the RegServer</source>
         <translation>REG 서버 로그인 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3868"/>
+        <location filename="../mainwindow.cpp" line="3845"/>
         <source>The certificate is revoked</source>
         <translation>인증서가 폐기 되었습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3965"/>
-        <location filename="../mainwindow.cpp" line="4039"/>
-        <location filename="../mainwindow.cpp" line="4224"/>
-        <location filename="../mainwindow.cpp" line="4302"/>
-        <location filename="../mainwindow.cpp" line="4369"/>
-        <location filename="../mainwindow.cpp" line="4439"/>
-        <location filename="../mainwindow.cpp" line="4509"/>
-        <location filename="../mainwindow.cpp" line="4711"/>
-        <location filename="../mainwindow.cpp" line="4780"/>
+        <location filename="../mainwindow.cpp" line="3942"/>
+        <location filename="../mainwindow.cpp" line="4016"/>
+        <location filename="../mainwindow.cpp" line="4201"/>
+        <location filename="../mainwindow.cpp" line="4279"/>
+        <location filename="../mainwindow.cpp" line="4346"/>
+        <location filename="../mainwindow.cpp" line="4416"/>
+        <location filename="../mainwindow.cpp" line="4486"/>
+        <location filename="../mainwindow.cpp" line="4688"/>
+        <location filename="../mainwindow.cpp" line="4757"/>
         <source>There is no data</source>
         <translation>데이타가 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4191"/>
+        <location filename="../mainwindow.cpp" line="4168"/>
         <source>Expire</source>
         <translation>만료일</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4283"/>
-        <location filename="../mainwindow.cpp" line="4352"/>
+        <location filename="../mainwindow.cpp" line="4260"/>
+        <location filename="../mainwindow.cpp" line="4329"/>
         <source>CRLDP</source>
         <translation>CRLDP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4352"/>
+        <location filename="../mainwindow.cpp" line="4329"/>
         <source>Cert</source>
         <translation>인증서</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4352"/>
-        <location filename="../mainwindow.cpp" line="4763"/>
+        <location filename="../mainwindow.cpp" line="4329"/>
+        <location filename="../mainwindow.cpp" line="4740"/>
         <source>Serial</source>
         <translation>일련번호</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4352"/>
+        <location filename="../mainwindow.cpp" line="4329"/>
         <source>RevokeDate</source>
         <translation>폐기날짜</translation>
     </message>
@@ -4325,15 +4326,15 @@
         <translation type="vanished">SSN</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4422"/>
-        <location filename="../mainwindow.cpp" line="4601"/>
+        <location filename="../mainwindow.cpp" line="4399"/>
+        <location filename="../mainwindow.cpp" line="4578"/>
         <source>Email</source>
         <translation>이메일</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4492"/>
-        <location filename="../mainwindow.cpp" line="4556"/>
-        <location filename="../mainwindow.cpp" line="4601"/>
+        <location filename="../mainwindow.cpp" line="4469"/>
+        <location filename="../mainwindow.cpp" line="4533"/>
+        <location filename="../mainwindow.cpp" line="4578"/>
         <source>Type</source>
         <translation>타입</translation>
     </message>
@@ -4354,18 +4355,18 @@
         <translation type="vanished">암호</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4642"/>
-        <location filename="../mainwindow.cpp" line="4694"/>
+        <location filename="../mainwindow.cpp" line="4619"/>
+        <location filename="../mainwindow.cpp" line="4671"/>
         <source>Kind</source>
         <translation>종류</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4694"/>
+        <location filename="../mainwindow.cpp" line="4671"/>
         <source>Operation</source>
         <translation>기능</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4694"/>
+        <location filename="../mainwindow.cpp" line="4671"/>
         <source>UserName</source>
         <translation>사용자 이름</translation>
     </message>
@@ -4374,12 +4375,12 @@
         <translation type="vanished">MAC</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4763"/>
+        <location filename="../mainwindow.cpp" line="4740"/>
         <source>SrcHash</source>
         <translation>소스해쉬</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4763"/>
+        <location filename="../mainwindow.cpp" line="4740"/>
         <source>Policy</source>
         <translation>정책</translation>
     </message>
@@ -4401,27 +4402,27 @@
         <translation>CRL 프로파일 만들기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="883"/>
+        <location filename="../mainwindow.cpp" line="867"/>
         <source>Delete CertProfile</source>
         <translation>인증서 프로파일 삭제</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="884"/>
+        <location filename="../mainwindow.cpp" line="868"/>
         <source>Edit CertProfile</source>
         <translation>인증서 프로파일 편집</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="890"/>
+        <location filename="../mainwindow.cpp" line="874"/>
         <source>Delete CRLProfile</source>
         <translation>CRL 프로파일 삭제</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="891"/>
+        <location filename="../mainwindow.cpp" line="875"/>
         <source>Edit CRLProfile</source>
         <translation>CRL 프로파일 편집</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="990"/>
+        <location filename="../mainwindow.cpp" line="967"/>
         <source>Save As ...</source>
         <translation>다른 이름으로 저장</translation>
     </message>
@@ -4446,18 +4447,18 @@
         <translation type="vanished">CertMan에 대해</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1610"/>
+        <location filename="../mainwindow.cpp" line="1587"/>
         <source>RootCA cannot be revoked</source>
         <translation>RootCA는 폐기 할 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2301"/>
-        <location filename="../mainwindow.cpp" line="2435"/>
+        <location filename="../mainwindow.cpp" line="2278"/>
+        <location filename="../mainwindow.cpp" line="2412"/>
         <source>Password required</source>
         <translation>암호가 필요합니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2413"/>
+        <location filename="../mainwindow.cpp" line="2390"/>
         <source>Please enter your current password first</source>
         <translation>먼저 현재 암호를 입력하세요</translation>
     </message>
@@ -4513,32 +4514,32 @@
         <translation>내보내기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="835"/>
+        <location filename="../mainwindow.cpp" line="826"/>
         <source>Verify CRL</source>
         <translation>CRL 검증</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="885"/>
+        <location filename="../mainwindow.cpp" line="869"/>
         <source>Copy CertProfile</source>
         <translation>인증서 프로파일 복사</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="892"/>
+        <location filename="../mainwindow.cpp" line="876"/>
         <source>Copy CRLProfile</source>
         <translation>CRL 프로파일 복사</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="900"/>
+        <location filename="../mainwindow.cpp" line="884"/>
         <source>Edit Config</source>
         <translation>설정 편집</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="901"/>
+        <location filename="../mainwindow.cpp" line="885"/>
         <source>Delete Config</source>
         <translation>설정 삭제</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1027"/>
         <source>failed to open database</source>
         <translation>데이타 베이스 열기 실패</translation>
     </message>
@@ -4551,88 +4552,88 @@
         <translation type="vanished">데이타 베이스 열기 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1250"/>
+        <location filename="../mainwindow.cpp" line="1227"/>
         <source>Database is not connected</source>
         <translation>데이타베이스가 연결 안됨</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1279"/>
-        <location filename="../mainwindow.cpp" line="1291"/>
-        <location filename="../mainwindow.cpp" line="1305"/>
-        <location filename="../mainwindow.cpp" line="1327"/>
-        <location filename="../mainwindow.cpp" line="1339"/>
-        <location filename="../mainwindow.cpp" line="1352"/>
-        <location filename="../mainwindow.cpp" line="1371"/>
-        <location filename="../mainwindow.cpp" line="1388"/>
-        <location filename="../mainwindow.cpp" line="1406"/>
-        <location filename="../mainwindow.cpp" line="1424"/>
-        <location filename="../mainwindow.cpp" line="1448"/>
-        <location filename="../mainwindow.cpp" line="1466"/>
-        <location filename="../mainwindow.cpp" line="1516"/>
-        <location filename="../mainwindow.cpp" line="1558"/>
-        <location filename="../mainwindow.cpp" line="1585"/>
-        <location filename="../mainwindow.cpp" line="1623"/>
-        <location filename="../mainwindow.cpp" line="1635"/>
-        <location filename="../mainwindow.cpp" line="1649"/>
-        <location filename="../mainwindow.cpp" line="1663"/>
-        <location filename="../mainwindow.cpp" line="1680"/>
-        <location filename="../mainwindow.cpp" line="1698"/>
-        <location filename="../mainwindow.cpp" line="1722"/>
-        <location filename="../mainwindow.cpp" line="1744"/>
+        <location filename="../mainwindow.cpp" line="1256"/>
+        <location filename="../mainwindow.cpp" line="1268"/>
+        <location filename="../mainwindow.cpp" line="1282"/>
+        <location filename="../mainwindow.cpp" line="1304"/>
+        <location filename="../mainwindow.cpp" line="1316"/>
+        <location filename="../mainwindow.cpp" line="1329"/>
+        <location filename="../mainwindow.cpp" line="1348"/>
+        <location filename="../mainwindow.cpp" line="1365"/>
+        <location filename="../mainwindow.cpp" line="1383"/>
+        <location filename="../mainwindow.cpp" line="1401"/>
+        <location filename="../mainwindow.cpp" line="1425"/>
+        <location filename="../mainwindow.cpp" line="1443"/>
+        <location filename="../mainwindow.cpp" line="1493"/>
+        <location filename="../mainwindow.cpp" line="1535"/>
+        <location filename="../mainwindow.cpp" line="1562"/>
+        <location filename="../mainwindow.cpp" line="1600"/>
+        <location filename="../mainwindow.cpp" line="1612"/>
+        <location filename="../mainwindow.cpp" line="1626"/>
+        <location filename="../mainwindow.cpp" line="1640"/>
+        <location filename="../mainwindow.cpp" line="1657"/>
+        <location filename="../mainwindow.cpp" line="1675"/>
+        <location filename="../mainwindow.cpp" line="1699"/>
+        <location filename="../mainwindow.cpp" line="1721"/>
+        <location filename="../mainwindow.cpp" line="1740"/>
         <location filename="../mainwindow.cpp" line="1763"/>
-        <location filename="../mainwindow.cpp" line="1786"/>
-        <location filename="../mainwindow.cpp" line="1830"/>
-        <location filename="../mainwindow.cpp" line="1852"/>
-        <location filename="../mainwindow.cpp" line="1874"/>
-        <location filename="../mainwindow.cpp" line="1913"/>
-        <location filename="../mainwindow.cpp" line="1934"/>
-        <location filename="../mainwindow.cpp" line="1953"/>
-        <location filename="../mainwindow.cpp" line="1966"/>
-        <location filename="../mainwindow.cpp" line="1979"/>
-        <location filename="../mainwindow.cpp" line="1992"/>
-        <location filename="../mainwindow.cpp" line="2005"/>
-        <location filename="../mainwindow.cpp" line="2018"/>
-        <location filename="../mainwindow.cpp" line="2031"/>
-        <location filename="../mainwindow.cpp" line="2076"/>
-        <location filename="../mainwindow.cpp" line="2107"/>
-        <location filename="../mainwindow.cpp" line="2137"/>
-        <location filename="../mainwindow.cpp" line="2173"/>
-        <location filename="../mainwindow.cpp" line="2207"/>
-        <location filename="../mainwindow.cpp" line="2533"/>
-        <location filename="../mainwindow.cpp" line="2563"/>
-        <location filename="../mainwindow.cpp" line="2593"/>
-        <location filename="../mainwindow.cpp" line="2619"/>
-        <location filename="../mainwindow.cpp" line="2647"/>
-        <location filename="../mainwindow.cpp" line="2707"/>
-        <location filename="../mainwindow.cpp" line="2733"/>
-        <location filename="../mainwindow.cpp" line="2767"/>
-        <location filename="../mainwindow.cpp" line="2789"/>
-        <location filename="../mainwindow.cpp" line="2815"/>
-        <location filename="../mainwindow.cpp" line="2832"/>
-        <location filename="../mainwindow.cpp" line="2864"/>
-        <location filename="../mainwindow.cpp" line="2876"/>
-        <location filename="../mainwindow.cpp" line="3279"/>
-        <location filename="../mainwindow.cpp" line="3299"/>
-        <location filename="../mainwindow.cpp" line="3319"/>
-        <location filename="../mainwindow.cpp" line="3339"/>
-        <location filename="../mainwindow.cpp" line="3359"/>
-        <location filename="../mainwindow.cpp" line="3379"/>
-        <location filename="../mainwindow.cpp" line="3399"/>
-        <location filename="../mainwindow.cpp" line="3419"/>
-        <location filename="../mainwindow.cpp" line="3439"/>
-        <location filename="../mainwindow.cpp" line="3458"/>
-        <location filename="../mainwindow.cpp" line="3477"/>
-        <location filename="../mainwindow.cpp" line="3496"/>
+        <location filename="../mainwindow.cpp" line="1807"/>
+        <location filename="../mainwindow.cpp" line="1829"/>
+        <location filename="../mainwindow.cpp" line="1851"/>
+        <location filename="../mainwindow.cpp" line="1890"/>
+        <location filename="../mainwindow.cpp" line="1911"/>
+        <location filename="../mainwindow.cpp" line="1930"/>
+        <location filename="../mainwindow.cpp" line="1943"/>
+        <location filename="../mainwindow.cpp" line="1956"/>
+        <location filename="../mainwindow.cpp" line="1969"/>
+        <location filename="../mainwindow.cpp" line="1982"/>
+        <location filename="../mainwindow.cpp" line="1995"/>
+        <location filename="../mainwindow.cpp" line="2008"/>
+        <location filename="../mainwindow.cpp" line="2053"/>
+        <location filename="../mainwindow.cpp" line="2084"/>
+        <location filename="../mainwindow.cpp" line="2114"/>
+        <location filename="../mainwindow.cpp" line="2150"/>
+        <location filename="../mainwindow.cpp" line="2184"/>
+        <location filename="../mainwindow.cpp" line="2510"/>
+        <location filename="../mainwindow.cpp" line="2540"/>
+        <location filename="../mainwindow.cpp" line="2570"/>
+        <location filename="../mainwindow.cpp" line="2596"/>
+        <location filename="../mainwindow.cpp" line="2624"/>
+        <location filename="../mainwindow.cpp" line="2684"/>
+        <location filename="../mainwindow.cpp" line="2710"/>
+        <location filename="../mainwindow.cpp" line="2744"/>
+        <location filename="../mainwindow.cpp" line="2766"/>
+        <location filename="../mainwindow.cpp" line="2792"/>
+        <location filename="../mainwindow.cpp" line="2809"/>
+        <location filename="../mainwindow.cpp" line="2841"/>
+        <location filename="../mainwindow.cpp" line="2853"/>
+        <location filename="../mainwindow.cpp" line="3256"/>
+        <location filename="../mainwindow.cpp" line="3276"/>
+        <location filename="../mainwindow.cpp" line="3296"/>
+        <location filename="../mainwindow.cpp" line="3316"/>
+        <location filename="../mainwindow.cpp" line="3336"/>
+        <location filename="../mainwindow.cpp" line="3356"/>
+        <location filename="../mainwindow.cpp" line="3376"/>
+        <location filename="../mainwindow.cpp" line="3396"/>
+        <location filename="../mainwindow.cpp" line="3416"/>
+        <location filename="../mainwindow.cpp" line="3435"/>
+        <location filename="../mainwindow.cpp" line="3454"/>
+        <location filename="../mainwindow.cpp" line="3473"/>
         <source>The database is not connected.</source>
         <translation>데이타베이스가 연결 안됨</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1592"/>
+        <location filename="../mainwindow.cpp" line="1569"/>
         <source>There is no certificate selected</source>
         <translation>선택 된 인증서가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1598"/>
+        <location filename="../mainwindow.cpp" line="1575"/>
         <source>Select a certificate</source>
         <translation>인증서를 선택하세요</translation>
     </message>
@@ -4657,8 +4658,8 @@
         <translation type="vanished">응답 디코딩 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3747"/>
-        <location filename="../mainwindow.cpp" line="3846"/>
+        <location filename="../mainwindow.cpp" line="3724"/>
+        <location filename="../mainwindow.cpp" line="3823"/>
         <source>There is no user</source>
         <translation>사용자가 없습니다</translation>
     </message>
@@ -4667,7 +4668,7 @@
         <translation type="vanished">Reg 서버 로그인 실패</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4642"/>
+        <location filename="../mainwindow.cpp" line="4619"/>
         <source>Value</source>
         <translation>값</translation>
     </message>
@@ -4677,9 +4678,9 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="156"/>
-        <location filename="../mainwindow.cpp" line="968"/>
-        <location filename="../mainwindow.cpp" line="1211"/>
-        <location filename="../mainwindow.cpp" line="1226"/>
+        <location filename="../mainwindow.cpp" line="945"/>
+        <location filename="../mainwindow.cpp" line="1188"/>
+        <location filename="../mainwindow.cpp" line="1203"/>
         <source>Database is already open</source>
         <translation>데이타 베이스 파일이 이미 열었습니다</translation>
     </message>
@@ -4864,8 +4865,8 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="495"/>
-        <location filename="../mainwindow.cpp" line="973"/>
-        <location filename="../mainwindow.cpp" line="2293"/>
+        <location filename="../mainwindow.cpp" line="950"/>
+        <location filename="../mainwindow.cpp" line="2270"/>
         <source>Set private key password</source>
         <translation>개인키 패스워드 설정</translation>
     </message>
@@ -4876,7 +4877,7 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="503"/>
-        <location filename="../mainwindow.cpp" line="2424"/>
+        <location filename="../mainwindow.cpp" line="2401"/>
         <source>Change private key password</source>
         <translation>개인키 패스워드 변경</translation>
     </message>
@@ -4970,34 +4971,30 @@
         <translation type="vanished">체인 내보내기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="820"/>
         <source>UpdateWithCMP</source>
-        <translation>CMP로 갱신</translation>
+        <translation type="vanished">CMP로 갱신</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="821"/>
         <source>RevokeWithCMP</source>
-        <translation>CMP로 폐기</translation>
+        <translation type="vanished">CMP로 폐기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="823"/>
+        <location filename="../mainwindow.cpp" line="818"/>
         <source>StatusWithReg</source>
         <translation>REG 로 상태보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="824"/>
+        <location filename="../mainwindow.cpp" line="819"/>
         <source>RevokeWithReg</source>
         <translation>REG로 폐기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="826"/>
         <source>RenewWithSCEP</source>
-        <translation>SCEP로 갱신</translation>
+        <translation type="vanished">SCEP로 갱신</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="827"/>
         <source>Get CRL with SCEP</source>
-        <translation>SCEP로 CRL가져오기</translation>
+        <translation type="vanished">SCEP로 CRL가져오기</translation>
     </message>
     <message>
         <source>Export With PrivateKeyInfo</source>
@@ -5008,27 +5005,25 @@
         <translation type="vanished">암호화된 개인키로 내보내기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="876"/>
         <source>Issue with SCEP</source>
-        <translation>SCEP로 발급</translation>
+        <translation type="vanished">SCEP로 발급</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="882"/>
+        <location filename="../mainwindow.cpp" line="866"/>
         <source>View CertProfile</source>
         <translation>인증서 프로파일 보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="889"/>
+        <location filename="../mainwindow.cpp" line="873"/>
         <source>View CRLProfile</source>
         <translation>CRL 프로파일 보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="912"/>
         <source>Issue with CMP</source>
-        <translation>CMP로 발급</translation>
+        <translation type="vanished">CMP로 발급</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="923"/>
+        <location filename="../mainwindow.cpp" line="900"/>
         <source>Remove Certificate</source>
         <translation>폐기 인증서 제거</translation>
     </message>
@@ -5185,7 +5180,7 @@
         <translation type="vanished">키 번호(%1) 은 요청서 또는 인증서에서 이미 사용 되고 있습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="854"/>
+        <location filename="../mainwindow.cpp" line="845"/>
         <source>View PrivateKey</source>
         <translation>개인키 보기</translation>
     </message>
@@ -5203,7 +5198,7 @@
         <translation type="vanished">KMIP 공개키는 볼수 없습니다:%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="851"/>
+        <location filename="../mainwindow.cpp" line="842"/>
         <source>Export PublicKey</source>
         <translation>공개키 내보내기</translation>
     </message>
@@ -5216,7 +5211,7 @@
         <translation type="vanished">KMIP 개인키는 읽을 수 없습니다:%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="866"/>
+        <location filename="../mainwindow.cpp" line="857"/>
         <source>Import CSR</source>
         <translation>CSR 가져오기</translation>
     </message>
@@ -5237,17 +5232,17 @@
         <translation>CertStudio 에 대해서</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="867"/>
+        <location filename="../mainwindow.cpp" line="858"/>
         <source>View CSR</source>
         <translation>CSR 보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="907"/>
+        <location filename="../mainwindow.cpp" line="891"/>
         <source>Modify User</source>
         <translation>사용자 편집</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1021"/>
+        <location filename="../mainwindow.cpp" line="998"/>
         <source>Database(%1) created successfully</source>
         <translation>데이타베이스(%1) 생성 성공하였습니다</translation>
     </message>
@@ -5256,27 +5251,27 @@
         <translation type="vanished">CertStudio 가 열려 있습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1254"/>
+        <location filename="../mainwindow.cpp" line="1231"/>
         <source>Do you want to close the database?</source>
         <translation>데이타베이스를 닫겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1862"/>
+        <location filename="../mainwindow.cpp" line="1839"/>
         <source>Do you want to remove it?</source>
         <translation>제거 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2540"/>
+        <location filename="../mainwindow.cpp" line="2517"/>
         <source>No item selected</source>
         <translation>선택된 아이템이 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2597"/>
+        <location filename="../mainwindow.cpp" line="2574"/>
         <source>Are you sure you want to delete this certificate profile?</source>
         <translation>인증서 프로파일을 삭제 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2623"/>
+        <location filename="../mainwindow.cpp" line="2600"/>
         <source>Are you sure you want to delete this CRL profile?</source>
         <translation>이 CRL 프로파일을 삭제 하시겠습니까?</translation>
     </message>
@@ -5285,42 +5280,42 @@
         <translation type="vanished">인증서를 정말로 삭제 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2711"/>
+        <location filename="../mainwindow.cpp" line="2688"/>
         <source>Are you sure you want to delete this CRL?</source>
         <translation>CRL 을 삭제 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2737"/>
+        <location filename="../mainwindow.cpp" line="2714"/>
         <source>Are you sure you want to delete this key pair?</source>
         <translation>이 키 쌍을 삭제 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2752"/>
+        <location filename="../mainwindow.cpp" line="2729"/>
         <source>KeyNum(%1) is already used by a request or certificate</source>
         <translation>KeyNum(%1) 은 이미 요청 또는 인증서에서 사용 중입니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2771"/>
+        <location filename="../mainwindow.cpp" line="2748"/>
         <source>Are you sure you want to delete this request?</source>
         <translation>이 요청서를 삭제 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2793"/>
+        <location filename="../mainwindow.cpp" line="2770"/>
         <source>Are you sure you want to delete this user?</source>
         <translation>사용자를 삭제 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2836"/>
+        <location filename="../mainwindow.cpp" line="2813"/>
         <source>Are you sure you want to delete this signer?</source>
         <translation>서명자를 삭제 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3264"/>
+        <location filename="../mainwindow.cpp" line="3241"/>
         <source>Start logging</source>
         <translation>로그기록 시작</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3271"/>
+        <location filename="../mainwindow.cpp" line="3248"/>
         <source>Stop logging</source>
         <translation>로그 기록 중지</translation>
     </message>
@@ -5333,7 +5328,7 @@
         <translation type="vanished">폐기 정보 가져오기에 실패: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4089"/>
+        <location filename="../mainwindow.cpp" line="4066"/>
         <source>NotBefore</source>
         <translation>유효기간(시작)</translation>
     </message>
@@ -5368,7 +5363,7 @@
         <translation type="vanished">데이타 베이스가 연결 되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1261"/>
+        <location filename="../mainwindow.cpp" line="1238"/>
         <source>Database is closed</source>
         <translation>데이타베이스가 종료되었습니다.</translation>
     </message>
@@ -5377,7 +5372,7 @@
         <translation type="vanished">정말로 제거 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2393"/>
+        <location filename="../mainwindow.cpp" line="2370"/>
         <source>Database is not opened</source>
         <translation>데이타베이스가 열려 있지 않습니다</translation>
     </message>
@@ -5386,8 +5381,8 @@
         <translation type="vanished">개인키가 암호화 설정이 이미 되었습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2278"/>
-        <location filename="../mainwindow.cpp" line="2399"/>
+        <location filename="../mainwindow.cpp" line="2255"/>
+        <location filename="../mainwindow.cpp" line="2376"/>
         <source>There is no license</source>
         <translation>라이센스가 없습니다</translation>
     </message>
@@ -5412,7 +5407,7 @@
         <translation>질문과 답변하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1475"/>
+        <location filename="../mainwindow.cpp" line="1452"/>
         <source>There is no certificate profile</source>
         <translation>인증서 프로파일이 없습니다</translation>
     </message>
@@ -5455,8 +5450,8 @@
         <translation type="vanished">유효한 키 쌍이 없습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4141"/>
-        <location filename="../mainwindow.cpp" line="4283"/>
+        <location filename="../mainwindow.cpp" line="4118"/>
+        <location filename="../mainwindow.cpp" line="4260"/>
         <source>ThisUpdate</source>
         <translation>이번 업데이트</translation>
     </message>
@@ -5481,7 +5476,7 @@
         <translation type="vanished">개인키 패스워드 변경</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2379"/>
+        <location filename="../mainwindow.cpp" line="2356"/>
         <source>Password set successfully</source>
         <translation>패스워드 설정에 성공하였습니다</translation>
     </message>
@@ -5498,7 +5493,7 @@
         <translation type="vanished">새로운 패스워드 설정에 실패하였습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2521"/>
+        <location filename="../mainwindow.cpp" line="2498"/>
         <source>Password changed successfully</source>
         <translation>패스워드 변경에 성공 하였습니다</translation>
     </message>
@@ -8137,34 +8132,34 @@
         <translation type="vanished">라이선스가 맞지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="471"/>
-        <location filename="../man_applet.cpp" line="486"/>
+        <location filename="../man_applet.cpp" line="478"/>
+        <location filename="../man_applet.cpp" line="493"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="496"/>
-        <location filename="../man_applet.cpp" line="510"/>
-        <location filename="../man_applet.cpp" line="543"/>
-        <location filename="../man_applet.cpp" line="567"/>
+        <location filename="../man_applet.cpp" line="503"/>
+        <location filename="../man_applet.cpp" line="517"/>
+        <location filename="../man_applet.cpp" line="550"/>
+        <location filename="../man_applet.cpp" line="574"/>
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="497"/>
-        <location filename="../man_applet.cpp" line="544"/>
-        <location filename="../man_applet.cpp" line="568"/>
+        <location filename="../man_applet.cpp" line="504"/>
+        <location filename="../man_applet.cpp" line="551"/>
+        <location filename="../man_applet.cpp" line="575"/>
         <source>No</source>
         <translation>아니오</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="511"/>
-        <location filename="../man_applet.cpp" line="545"/>
+        <location filename="../man_applet.cpp" line="518"/>
+        <location filename="../man_applet.cpp" line="552"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="532"/>
+        <location filename="../man_applet.cpp" line="539"/>
         <source>Invalid character: %1</source>
         <translation>잘못된 문자: %1</translation>
     </message>
@@ -9183,7 +9178,7 @@
     <message>
         <location filename="../pri_key_info_dlg.ui" line="25"/>
         <location filename="../pri_key_info_dlg.cpp" line="108"/>
-        <location filename="../pri_key_info_dlg.cpp" line="976"/>
+        <location filename="../pri_key_info_dlg.cpp" line="984"/>
         <source>Private Key Information</source>
         <translation>개인키 정보</translation>
     </message>
@@ -9418,9 +9413,9 @@
         <translation type="vanished">키쌍 체크</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="863"/>
-        <location filename="../pri_key_info_dlg.cpp" line="945"/>
-        <location filename="../pri_key_info_dlg.cpp" line="1028"/>
+        <location filename="../pri_key_info_dlg.cpp" line="871"/>
+        <location filename="../pri_key_info_dlg.cpp" line="953"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1036"/>
         <source>Private key algorithm(%1) not supported</source>
         <translation>지원하지 않는 개인키 알고리즘[%1] 입니다</translation>
     </message>
@@ -9429,7 +9424,7 @@
         <translation type="vanished">PKCS11 세션 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="891"/>
+        <location filename="../pri_key_info_dlg.cpp" line="899"/>
         <source>failed to get PKCS11 Session: %1</source>
         <translation>PKCS11 세션 가져오기 실패: %1</translation>
     </message>
@@ -9439,37 +9434,37 @@
     </message>
     <message>
         <location filename="../pri_key_info_dlg.cpp" line="116"/>
-        <location filename="../pri_key_info_dlg.cpp" line="983"/>
+        <location filename="../pri_key_info_dlg.cpp" line="991"/>
         <source>Public Key Information</source>
         <translation>공개키 정보</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="911"/>
+        <location filename="../pri_key_info_dlg.cpp" line="919"/>
         <source>failed to get private key handle</source>
         <translation>개인키 핸들 가져오기 실패</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1085"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1093"/>
         <source>Public key algorithm(%1) not supported</source>
         <translation>지원하지 않는 공개키 알고리즘[%1] 입니다</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1110"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1118"/>
         <source>There is no HSM setting</source>
         <translation>HSM 설정이 되지 않았습니다</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1116"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1124"/>
         <source>This feature is not supported</source>
         <translation>지원하지 않는 기능입니다</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1198"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1206"/>
         <source>Successfully added private key and public key to HSM</source>
         <translation>HSM에 개인키 공개키 주입 성공</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1214"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1222"/>
         <source>Failed to add private key and public key to HSM [%1]</source>
         <translation>HSM에 개인키 공개키 주입 실패 [%1]</translation>
     </message>
@@ -9866,107 +9861,107 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../man_applet.cpp" line="656"/>
+        <location filename="../man_applet.cpp" line="663"/>
         <source>Cert Files</source>
         <translation>인증서 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="661"/>
+        <location filename="../man_applet.cpp" line="668"/>
         <source>CRL Files</source>
         <translation>CRL 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="666"/>
+        <location filename="../man_applet.cpp" line="673"/>
         <source>CSR Files</source>
         <translation>CSR 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="671"/>
-        <location filename="../man_applet.cpp" line="736"/>
+        <location filename="../man_applet.cpp" line="678"/>
+        <location filename="../man_applet.cpp" line="743"/>
         <source>PrivateKey Files</source>
         <translation>개인키 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="676"/>
+        <location filename="../man_applet.cpp" line="683"/>
         <source>DB Files</source>
         <translation>데이타 베이스 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="682"/>
+        <location filename="../man_applet.cpp" line="689"/>
         <source>DLL Files</source>
         <translation>DLL 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="685"/>
+        <location filename="../man_applet.cpp" line="692"/>
         <source>SO Files</source>
         <translation>SO 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="691"/>
+        <location filename="../man_applet.cpp" line="698"/>
         <source>Text Files</source>
         <translation>텍스트 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="696"/>
+        <location filename="../man_applet.cpp" line="703"/>
         <source>BER Files</source>
         <translation>BER 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="701"/>
+        <location filename="../man_applet.cpp" line="708"/>
         <source>Config Files</source>
         <translation>설정 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="706"/>
-        <location filename="../man_applet.cpp" line="744"/>
+        <location filename="../man_applet.cpp" line="713"/>
+        <location filename="../man_applet.cpp" line="751"/>
         <source>PFX Files</source>
         <translation>PFX 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="711"/>
+        <location filename="../man_applet.cpp" line="718"/>
         <source>Binary Files</source>
         <translation>바이너리 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="716"/>
+        <location filename="../man_applet.cpp" line="723"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="721"/>
-        <location filename="../man_applet.cpp" line="740"/>
+        <location filename="../man_applet.cpp" line="728"/>
+        <location filename="../man_applet.cpp" line="747"/>
         <source>PKCS8 Files</source>
         <translation>PKCS8 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="726"/>
+        <location filename="../man_applet.cpp" line="733"/>
         <source>JSON Files</source>
         <translation>JSON 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="731"/>
+        <location filename="../man_applet.cpp" line="738"/>
         <source>License Files</source>
         <translation>라이선스 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="749"/>
+        <location filename="../man_applet.cpp" line="756"/>
         <source>All Files (*.*)</source>
         <translation>모든 파일들 (*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="832"/>
-        <location filename="../man_applet.cpp" line="856"/>
+        <location filename="../man_applet.cpp" line="839"/>
+        <location filename="../man_applet.cpp" line="863"/>
         <source>Open %1</source>
         <translation>%1 열기</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="880"/>
-        <location filename="../man_applet.cpp" line="916"/>
+        <location filename="../man_applet.cpp" line="887"/>
+        <location filename="../man_applet.cpp" line="923"/>
         <source>Save %1</source>
         <translation>%1 저장</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="937"/>
+        <location filename="../man_applet.cpp" line="944"/>
         <source>Open Directory</source>
         <translation>디렉토리 열기</translation>
     </message>
@@ -9979,41 +9974,41 @@
         <translation type="vanished">인증서 파일들 (*.crt);;DER 파일들 (*.der);;모든 파일들 (*.*)</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="3600"/>
+        <location filename="../commons.cpp" line="3656"/>
         <source>Key Files (*.key);;DER Files (*.der);;All Files (*.*)</source>
         <translation>키 파일들 (*.key);;DER 파일들 (*.der);;모든 파일들 (*.*)</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="3602"/>
+        <location filename="../commons.cpp" line="3658"/>
         <source>Cert Files (*.crt);;DER Files (*.der);;All Files (*.*)</source>
         <translation>인증서 파일들 (*.crt);;DER 파일들 (*.der);;모든 파일들 (*.*)</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="3605"/>
+        <location filename="../commons.cpp" line="3661"/>
         <source>Open File</source>
         <translation>파일 열기</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4380"/>
-        <location filename="../commons.cpp" line="4385"/>
-        <location filename="../commons.cpp" line="4390"/>
+        <location filename="../commons.cpp" line="4436"/>
+        <location filename="../commons.cpp" line="4441"/>
+        <location filename="../commons.cpp" line="4446"/>
         <source>CreationTime</source>
         <translation>생성시간</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4428"/>
+        <location filename="../commons.cpp" line="4484"/>
         <source>Parameter</source>
         <translation>파라미터</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4438"/>
+        <location filename="../commons.cpp" line="4494"/>
         <source>Key Length</source>
         <translation>키 길이</translation>
     </message>
     <message>
-        <location filename="../commons.cpp" line="4431"/>
-        <location filename="../commons.cpp" line="4433"/>
-        <location filename="../commons.cpp" line="4435"/>
+        <location filename="../commons.cpp" line="4487"/>
+        <location filename="../commons.cpp" line="4489"/>
+        <location filename="../commons.cpp" line="4491"/>
         <source>Named Curve</source>
         <translation>커브 이름</translation>
     </message>
@@ -10216,7 +10211,7 @@
         <translation type="vanished">PEM 전체 체인 형식 파일</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="984"/>
+        <location filename="../mainwindow.cpp" line="961"/>
         <source>DB Files (*.db *.db3 *.xdb);;All Files (*.*)</source>
         <translation>데이타베이스 파일들 (*.db *.db3 *.xdb);;모든 파일들 (*.*)</translation>
     </message>
