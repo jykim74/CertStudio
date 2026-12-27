@@ -203,6 +203,7 @@ private:
     QString method_;
     QString path_;
     QString version_;
+    QString nonce_;
 
     QMap<QString, QString> headers_;
     QByteArray body_;

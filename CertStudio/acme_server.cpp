@@ -374,7 +374,7 @@ void ACMEServer::makeErrorRsp( int nStatus, QJsonObject& rspObj )
     switch (nStatus) {
     case 400:
         strType = "urn:ietf:params:acme:error:badNonce";
-        strDetail = "JWS has no anti-replay nonce";
+        strDetail = "JWS has badNonce";
         break;
 
     case 405:
@@ -705,6 +705,8 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
         if( count > 0 )
         {
             acme_stat = acme_stats_[strKID];
+            QString strSNonce = acme_stat.getNonce();
+            if( strSNonce.length() < 1 ) acme_stat.setNonce( nonce_ );
 
             if( strNonce != acme_stat.getNonce() )
             {
@@ -721,7 +723,6 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
             acme_stat.setNonce( getNewNonce() );
         }
 
-        acme_stat.setNonce( strNonce );
         bPost = true;
     }
 
@@ -763,10 +764,10 @@ int ACMEServer::procACME( const QString strMethod, const QString strPath, const 
     }
     else if( strCmd.compare(kACME_NewNonce, Qt::CaseInsensitive ) == 0 )
     {
-        QString strNewNonce = getNewNonce();
-        log( QString( "NewNonce: %1" ).arg( strNewNonce ));
-        QString strNonce = QString( "Replay-Nonce: %1" ).arg( strNewNonce);
-        acme_stat.setNonce( strNewNonce );
+        nonce_ = getNewNonce();
+        log( QString( "NewNonce: %1" ).arg( nonce_ ));
+        QString strNonce = QString( "Replay-Nonce: %1" ).arg( nonce_ );
+        acme_stat.setNonce( nonce_ );
         rspHeaders.append( strNonce );
     }
     else if( strCmd.compare(kACME_NewOrder, Qt::CaseInsensitive ) == 0 && (bPost == true) )
