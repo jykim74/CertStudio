@@ -1221,7 +1221,7 @@ static int _getNC( const BIN *pBinExt, bool bShow, QString& strVal )
             if( pCurList->sNameConsts.nKind == JS_PKI_NAME_CONSTS_KIND_PST )
             {
                 if( pi == 1 ) strVal += QString( "Permitted\n" );
-                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( pi ).arg( pCurList->sNameConsts.nMax ).arg( pCurList->sNameConsts.nMin );
+                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( pi ).arg( pCurList->sNameConsts.nMin ).arg( pCurList->sNameConsts.nMax );
                 strVal += QString( "  %1 : %2\n" ).arg( strType ).arg( pCurList->sNameConsts.pValue );
 
                 pi++;
@@ -1229,7 +1229,7 @@ static int _getNC( const BIN *pBinExt, bool bShow, QString& strVal )
             else
             {
                 if( ei == 1 ) strVal += QString( "Excluded\n" );
-                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( ei ).arg( pCurList->sNameConsts.nMax ).arg( pCurList->sNameConsts.nMin );
+                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( ei ).arg( pCurList->sNameConsts.nMin ).arg( pCurList->sNameConsts.nMax );
                 strVal += QString( "  %1 : %2\n" ).arg( strType ).arg( pCurList->sNameConsts.pValue );
 
                 ei++;
@@ -1280,7 +1280,7 @@ static const QString _getNCProfile( const QString strVal )
         if( strKind == "permittedSubtrees" )
         {
             if( pi == 1 ) strShow += QString( "Permitted\n" );
-            strShow += QString( " [%1]Subtrees(%2..%3)\n" ).arg( pi ).arg( strMax ).arg( strMin );
+            strShow += QString( " [%1]Subtrees(%2..%3)\n" ).arg( pi ).arg( strMin ).arg( strMax );
             strShow += QString( "  %1 : %2\n" ).arg( strType ).arg( strData );
 
             pi++;
@@ -1288,7 +1288,7 @@ static const QString _getNCProfile( const QString strVal )
         else if( strKind == "excludedSubtrees" )
         {
             if( ei == 1 ) strShow += QString( "Excluded\n" );
-            strShow += QString( " [%1]Subtrees(%2..%3)\n" ).arg( ei ).arg( strMax ).arg( strMin );
+            strShow += QString( " [%1]Subtrees(%2..%3)\n" ).arg( ei ).arg( strMin ).arg( strMax );
             strShow += QString( "  %1 : %2\n" ).arg( strType ).arg( strData );
 
             ei++;

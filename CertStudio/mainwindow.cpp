@@ -1231,15 +1231,14 @@ void MainWindow::logout()
         bool bVal = manApplet->yesOrNoBox( tr( "Do you want to close the database?"), this, false );
         if( bVal == false ) return;
 
+        if( manApplet->isENT() )
+            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_LOGOUT, "" );
+
         dbMgr->close();
         removeAllRight();
         left_model_->clear();
         manApplet->clearPasswdKey();
         manApplet->messageBox( tr( "Database is closed"), this );
-
-        if( manApplet->isENT() )
-            addAudit( manApplet->dbMgr(), JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_LOGOUT, "" );
-
     }
 }
 

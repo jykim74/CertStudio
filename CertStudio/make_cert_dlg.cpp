@@ -676,7 +676,10 @@ void MakeCertDlg::accept()
     else if( isKMIPPrivate( signKeyPair.getAlg() ) == true )
     {
         if( manApplet->settingsMgr()->KMIPUse() == 0 )
+        {
+            ret = JSR_INVALID_TYPE;
             goto end;
+        }
 
         SSL_CTX *pCTX = NULL;
         SSL *pSSL = NULL;

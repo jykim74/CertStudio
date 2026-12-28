@@ -386,7 +386,8 @@ void RenewCertDlg::accept()
     madeCertRec.setCRLDP( cert.getCRLDP() );
     madeCertRec.setKeyHash( cert.getKeyHash() );
 
-    dbMgr->addCertRec( madeCertRec );
+    ret = dbMgr->addCertRec( madeCertRec );
+    if( ret != JSR_OK ) goto end;
 
     if( mRevokeCheck->isChecked() )
     {
