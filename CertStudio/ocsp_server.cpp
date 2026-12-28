@@ -261,9 +261,7 @@ int OCSPServer::getCertStatus( JCertIDInfo *pIDInfo, JCertStatusInfo *pStatusInf
 
     if( manApplet->isENT() )
     {
-        auditRec.setKind( JS_GEN_KIND_CERT_STUDIO );
-        auditRec.setOperation( JS_GEN_OP_CHECK_OCSP );
-        dbMgr->addAuditRec( auditRec );
+        addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_CHECK_OCSP, "" );
     }
 
     JS_OCSP_setCertStatusInfo( pStatusInfo, nStatus, nReason, tRevokedTime, NULL );

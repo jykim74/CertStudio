@@ -274,9 +274,8 @@ int TSPServer::procTSP( const BIN *pReq, BIN *pRsp )
     tspRec.setTSTInfo( pHexTSTInfo );
     dbMgr->addTSPRec( tspRec );
 
-    auditRec.setKind( JS_GEN_KIND_CERT_STUDIO );
-    auditRec.setOperation( JS_GEN_OP_MAKE_TSP );
-    dbMgr->addAuditRec( auditRec );
+    if( manApplet->isENT() )
+        addAudit( dbMgr, JS_GEN_KIND_CERT_STUDIO, JS_GEN_OP_MAKE_TSP, "" );
 
     log( "TSP success" );
 
