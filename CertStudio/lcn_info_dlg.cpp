@@ -545,6 +545,7 @@ void LCNInfoDlg::clickGet()
     JS_LICENSE sNewLicense;
     QString strErr;
     BIN binPubKey = {0,0};
+    char *pJson = NULL;
 
     memset( &sNewLicense, 0x00, sizeof(sNewLicense));
 
@@ -589,7 +590,8 @@ void LCNInfoDlg::clickGet()
     }
 
 //    ret = JS_LCN_ParseBIN( &binLCN, &sInfo );
-    ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &sNewLicense );
+    JS_BIN_string( &binLCN, &pJson );
+    ret = JS_LCN_decodeJSON( pJson, &sNewLicense );
     if( ret != 0 )
     {
         strErr = tr( "failed to parse license file [%1]").arg( JERR(ret) );
@@ -632,6 +634,7 @@ end :
     JS_BIN_reset( &binLCN );
     JS_BIN_reset( &binPubKey );
     JS_LCN_resetLicense( &sNewLicense );
+    if( pJson ) JS_free( pJson );
 
     if( ret == 0 )
     {

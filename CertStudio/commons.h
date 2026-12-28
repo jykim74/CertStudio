@@ -20,6 +20,7 @@
 #include "js_pqc.h"
 #include "cert_rec.h"
 #include "crl_rec.h"
+#include "js_license.h"
 
 enum {
     DATA_HEX,
