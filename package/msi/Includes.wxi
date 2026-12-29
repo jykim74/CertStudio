@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Include Id="CertStudioInclude">
-  <?define CurrentCertStudioVersion="1.0.0" ?>
+  <?define CurrentCertStudioVersion="0.9.9" ?>
 
   <!-- CertStudio Product Guid  -->
-  <?define ProductGuid="75409269-5ECF-4403-90EE-26122850753B" ?> <!-- Version 1.0.0-->
+  <?define ProductGuid="75409269-5ECF-4403-90EE-26122850753B" ?> <!-- Version 0.9.9-->
 
   <?define CurrentUpdateGuid="51BD6738-571D-490C-AB88-5A8BA063EB41" ?>
   <?define GuidOfCustomComponent="51BD6738-571D-490C-AB88-5A8BA063EB42" ?>
