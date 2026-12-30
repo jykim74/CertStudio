@@ -8,7 +8,7 @@ CertStudio is a desktop application for managing X.509 certificates and related 
 
 Executable files are available for download for Windows, macOS (Intel), and Linux 64-bit.
 
-[CertStudio Download](https://jykim74.github.io/jklab/certstudio/download/)
+[CertStudio Download](https://jykim74.github.io/jklab/certstudio/)
 
 ## What you can do
 
